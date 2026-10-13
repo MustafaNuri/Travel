@@ -23,7 +23,7 @@
       "ad": "Teklif ve Fırsat",
       "pov": "Heng",
       "dosya": "roman/(3) Teklif ve Fırsat (Heng).md",
-      "imza": "721688bc66e3",
+      "imza": "fa3717d53a43",
       "ilk_yayin": "2026-08-19",
       "son_degisim": "2026-10-13"
     }
@@ -35,9 +35,9 @@
       "not": "Yolculuk Başladığında Galaksinin durumu",
       "dosya": "tarihce/Yolculuk_Başladığında_Galaksinin_durumu.md",
       "bos": false,
-      "imza": "f61f2ef1e3a8",
+      "imza": "e82b17d6918e",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-09"
+      "son_degisim": "2026-10-13"
     },
     {
       "no": 2,
@@ -111,6 +111,13 @@
       "durum": "guncellendi"
     },
     {
+      "baslik": "Tarihçe: Galaksinin Kısa Tarihi",
+      "url": "tarihce.html#bolum-1",
+      "tur": "tarihce",
+      "tarih": "2026-10-13",
+      "durum": "guncellendi"
+    },
+    {
       "baslik": "Pulsar Koloni Devleti",
       "url": "wiki.html?madde=Pulsar_Koloni_Devleti",
       "tur": "devlet",
@@ -120,13 +127,6 @@
     {
       "baslik": "Dünya",
       "url": "wiki.html?madde=Dünya",
-      "tur": "gezegen",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Gaida",
-      "url": "wiki.html?madde=Gaida",
       "tur": "gezegen",
       "tarih": "2026-10-10",
       "durum": "guncellendi"
