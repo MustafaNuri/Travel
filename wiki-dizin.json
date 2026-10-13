@@ -23,9 +23,9 @@
       "ad": "Teklif ve Fırsat",
       "pov": "Heng",
       "dosya": "roman/(3) Teklif ve Fırsat (Heng).md",
-      "imza": "f879a7f49551",
+      "imza": "721688bc66e3",
       "ilk_yayin": "2026-08-19",
-      "son_degisim": "2026-10-09"
+      "son_degisim": "2026-10-13"
     }
   ],
   "tarihce": [
@@ -62,6 +62,55 @@
   ],
   "son_eklenenler": [
     {
+      "baslik": "Alice - I",
+      "url": "wiki.html?madde=Alice_-_I",
+      "tur": "gezegen",
+      "tarih": "2026-10-13",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Henya - II",
+      "url": "wiki.html?madde=Henya_-_II",
+      "tur": "gezegen",
+      "tarih": "2026-10-13",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Henya - III",
+      "url": "wiki.html?madde=Henya_-_III",
+      "tur": "gezegen",
+      "tarih": "2026-10-13",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Alice",
+      "url": "wiki.html?madde=Alice",
+      "tur": "yildiz",
+      "tarih": "2026-10-13",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Henya",
+      "url": "wiki.html?madde=Henya",
+      "tur": "yildiz",
+      "tarih": "2026-10-13",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Antimadde Motoru",
+      "url": "wiki.html?madde=Antimadde_Motoru",
+      "tur": "teknoloji",
+      "tarih": "2026-10-13",
+      "durum": "guncellendi"
+    },
+    {
+      "baslik": "Kısım 3: Teklif ve Fırsat",
+      "url": "roman.html#bolum-3",
+      "tur": "bolum",
+      "tarih": "2026-10-13",
+      "durum": "guncellendi"
+    },
+    {
       "baslik": "Pulsar Koloni Devleti",
       "url": "wiki.html?madde=Pulsar_Koloni_Devleti",
       "tur": "devlet",
@@ -81,58 +130,49 @@
       "tur": "gezegen",
       "tarih": "2026-10-10",
       "durum": "guncellendi"
-    },
-    {
-      "baslik": "Jüpiter",
-      "url": "wiki.html?madde=Jüpiter",
-      "tur": "gezegen",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Locket",
-      "url": "wiki.html?madde=Locket",
-      "tur": "gezegen",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Luna",
-      "url": "wiki.html?madde=Luna",
-      "tur": "uydu",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Mars",
-      "url": "wiki.html?madde=Mars",
-      "tur": "gezegen",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Merkür",
-      "url": "wiki.html?madde=Merkür",
-      "tur": "gezegen",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Neptün",
-      "url": "wiki.html?madde=Neptün",
-      "tur": "gezegen",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Satürn",
-      "url": "wiki.html?madde=Satürn",
-      "tur": "gezegen",
-      "tarih": "2026-10-10",
-      "durum": "guncellendi"
     }
   ],
   "maddeler": [
+    {
+      "ad": "Alice",
+      "slug": "Alice",
+      "kategori": "Gok_Cisimleri/Yildizlar",
+      "dosya": "wiki/Gok_Cisimleri/Yildizlar/Alice.md",
+      "tur": "yildiz",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {},
+      "baglantilar": [],
+      "ozet": "",
+      "klasor": null,
+      "imza": "1185d44cbd78",
+      "ilk_yayin": "2026-10-13",
+      "son_degisim": "2026-10-13"
+    },
+    {
+      "ad": "Alice - I",
+      "slug": "Alice_-_I",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Alice_-_I.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Alice]]",
+        "sira": "1",
+        "renk": "#8dfb7e",
+        "sinif": "gaz devi",
+        "halka": "#8dfb7e"
+      },
+      "baglantilar": [
+        "Alice"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "d2246570599d",
+      "ilk_yayin": "2026-10-13",
+      "son_degisim": "2026-10-13"
+    },
     {
       "ad": "Antimadde Motoru",
       "slug": "Antimadde_Motoru",
@@ -148,14 +188,15 @@
         "Vermis Geçitleri",
         "Daytona Rejimi",
         "Pulsar Koloni Devleti",
+        "Alice - I",
         "Merkez Cumhuriyeti",
         "Yıldız Ateşeliği"
       ],
       "ozet": "Bu motor bulunduktan sonra her ne kadar antimadde lojistiği 2000'li yıllara göre kolaylaştırılmış olsa da antimadde yakıtı bugün (2298) bile yıldızlararası savaşın ve ticaretin en önemli unsurlarından biri olarak göze ça…",
       "klasor": null,
-      "imza": "1cef4d43eba2",
+      "imza": "1b09c2da9b30",
       "ilk_yayin": "2026-10-08",
-      "son_degisim": "2026-10-10"
+      "son_degisim": "2026-10-13"
     },
     {
       "ad": "Daytona Rejimi",
@@ -343,6 +384,70 @@
       "imza": "472a99bdddda",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-10-10"
+    },
+    {
+      "ad": "Henya",
+      "slug": "Henya",
+      "kategori": "Gok_Cisimleri/Yildizlar",
+      "dosya": "wiki/Gok_Cisimleri/Yildizlar/Henya.md",
+      "tur": "yildiz",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {},
+      "baglantilar": [],
+      "ozet": "",
+      "klasor": null,
+      "imza": "1185d44cbd78",
+      "ilk_yayin": "2026-10-13",
+      "son_degisim": "2026-10-13"
+    },
+    {
+      "ad": "Henya - II",
+      "slug": "Henya_-_II",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Henya_-_II.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Henya]]",
+        "sira": "3",
+        "renk": "#f3bf30",
+        "sinif": "süper dünya",
+        "halka": null
+      },
+      "baglantilar": [
+        "Henya"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "257c4eec369f",
+      "ilk_yayin": "2026-10-13",
+      "son_degisim": "2026-10-13"
+    },
+    {
+      "ad": "Henya - III",
+      "slug": "Henya_-_III",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Henya_-_III.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Henya]]",
+        "sira": "3",
+        "renk": "#82aff7",
+        "sinif": "süper dünya",
+        "halka": null
+      },
+      "baglantilar": [
+        "Henya"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "e57d569a57f4",
+      "ilk_yayin": "2026-10-13",
+      "son_degisim": "2026-10-13"
     },
     {
       "ad": "Jüpiter",
@@ -761,10 +866,13 @@
     "wiki/Fraksiyonlar/Pulsar_Koloni_Devleti.md",
     "wiki/Fraksiyonlar/Yıldız_Ateşeliği.md",
     "wiki/Fraksiyonlar/Üç_Yıldız_Şehirleri.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Alice_-_I.md",
     "wiki/Gok_Cisimleri/Gezegenler/Dünya.md",
     "wiki/Gok_Cisimleri/Gezegenler/Eminence_-_IV.md",
     "wiki/Gok_Cisimleri/Gezegenler/Erendil.md",
     "wiki/Gok_Cisimleri/Gezegenler/Gaida.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Henya_-_II.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Henya_-_III.md",
     "wiki/Gok_Cisimleri/Gezegenler/Jüpiter.md",
     "wiki/Gok_Cisimleri/Gezegenler/Locket.md",
     "wiki/Gok_Cisimleri/Gezegenler/Luna.md",
@@ -776,7 +884,9 @@
     "wiki/Gok_Cisimleri/Gezegenler/Uranüs.md",
     "wiki/Gok_Cisimleri/Gezegenler/Venno.md",
     "wiki/Gok_Cisimleri/Gezegenler/Venüs.md",
+    "wiki/Gok_Cisimleri/Yildizlar/Alice.md",
     "wiki/Gok_Cisimleri/Yildizlar/Eminence.md",
+    "wiki/Gok_Cisimleri/Yildizlar/Henya.md",
     "wiki/Gok_Cisimleri/Yildizlar/Tau_Ceti.md",
     "wiki/Teknoloji/Antimadde_Motoru.md",
     "wiki/Teknoloji/Destek_Ayakkabısı.md"
