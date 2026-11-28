@@ -26,6 +26,15 @@
       "imza": "fa3717d53a43",
       "ilk_yayin": "2026-08-19",
       "son_degisim": "2026-10-13"
+    },
+    {
+      "no": 4,
+      "ad": "Gerçekler",
+      "pov": "Tolya",
+      "dosya": "roman/(4) Gerçekler (Tolya).md",
+      "imza": "3f132b83c6cb",
+      "ilk_yayin": "2026-11-28",
+      "son_degisim": "2026-11-28"
     }
   ],
   "tarihce": [
@@ -62,73 +71,73 @@
   ],
   "son_eklenenler": [
     {
+      "baslik": "Earendil",
+      "url": "wiki.html?madde=Earendil",
+      "tur": "gezegen",
+      "tarih": "2026-11-28",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Kısım 4: Gerçekler",
+      "url": "roman.html#bolum-4",
+      "tur": "bolum",
+      "tarih": "2026-11-28",
+      "durum": "eklendi"
+    },
+    {
       "baslik": "Pulsar Koloni Devleti",
       "url": "wiki.html?madde=Pulsar_Koloni_Devleti",
       "tur": "devlet",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     },
     {
       "baslik": "Alice - I",
       "url": "wiki.html?madde=Alice_-_I",
       "tur": "gezegen",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     },
     {
       "baslik": "Dünya",
       "url": "wiki.html?madde=Dünya",
       "tur": "gezegen",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     },
     {
       "baslik": "Gaida",
       "url": "wiki.html?madde=Gaida",
       "tur": "gezegen",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     },
     {
       "baslik": "Henya - II",
       "url": "wiki.html?madde=Henya_-_II",
       "tur": "gezegen",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     },
     {
       "baslik": "Henya - III",
       "url": "wiki.html?madde=Henya_-_III",
       "tur": "gezegen",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     },
     {
       "baslik": "Jüpiter",
       "url": "wiki.html?madde=Jüpiter",
       "tur": "gezegen",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     },
     {
       "baslik": "Locket",
       "url": "wiki.html?madde=Locket",
       "tur": "gezegen",
-      "tarih": "2026-10-14",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Luna",
-      "url": "wiki.html?madde=Luna",
-      "tur": "uydu",
-      "tarih": "2026-10-14",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Mars",
-      "url": "wiki.html?madde=Mars",
-      "tur": "gezegen",
-      "tarih": "2026-10-14",
+      "tarih": "2026-11-28",
       "durum": "guncellendi"
     }
   ],
@@ -159,7 +168,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Alice]]",
-        "sira": 1,
+        "sira": "1",
         "renk": "#8dfb7e",
         "sinif": "gaz devi",
         "halka": "#8dfb7e"
@@ -169,9 +178,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "efbfc1eb5d36",
+      "imza": "d2246570599d",
       "ilk_yayin": "2026-10-13",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Antimadde Motoru",
@@ -186,17 +195,21 @@
         "Dünya",
         "Sol",
         "Vermis Geçitleri",
+        "Daytona - II",
         "Daytona Rejimi",
+        "Rhiannon - II",
+        "Seraphim - VI",
         "Pulsar Koloni Devleti",
         "Alice - I",
         "Merkez Cumhuriyeti",
+        "Anahtar - I",
         "Yıldız Ateşeliği"
       ],
       "ozet": "Bu motor bulunduktan sonra her ne kadar antimadde lojistiği 2000'li yıllara göre kolaylaştırılmış olsa da antimadde yakıtı bugün (2298) bile yıldızlararası savaşın ve ticaretin en önemli unsurlarından biri olarak göze ça…",
       "klasor": null,
-      "imza": "1b09c2da9b30",
+      "imza": "11bd52bb337a",
       "ilk_yayin": "2026-10-08",
-      "son_degisim": "2026-10-13"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Daytona Rejimi",
@@ -272,7 +285,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 3,
+        "sira": "3",
         "renk": "#0ca7fa",
         "sinif": "kayalık",
         "halka": null
@@ -282,9 +295,34 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "54f7f09238b5",
+      "imza": "80b47b138286",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
+    },
+    {
+      "ad": "Earendil",
+      "slug": "Earendil",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Earendil.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Kito]]",
+        "sira": null,
+        "sinif": "kayalık",
+        "halka": null,
+        "renk": "#9c5800",
+        "gravity": "0.82"
+      },
+      "baglantilar": [
+        "Kito"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "102a9ad2ec5e",
+      "ilk_yayin": "2026-11-28",
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Eminence",
@@ -336,31 +374,6 @@
       "son_degisim": "2026-10-09"
     },
     {
-      "ad": "Erendil",
-      "slug": "Erendil",
-      "kategori": "Gok_Cisimleri/Gezegenler",
-      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Erendil.md",
-      "tur": "gezegen",
-      "ilk_bolum": null,
-      "aliases": [],
-      "ozellikler": {
-        "sistem": "[[Kito]]",
-        "sira": null,
-        "sinif": "kayalık",
-        "halka": null,
-        "renk": "#9c5800",
-        "gravity": "0.82"
-      },
-      "baglantilar": [
-        "Kito"
-      ],
-      "ozet": "",
-      "klasor": null,
-      "imza": "102a9ad2ec5e",
-      "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-09"
-    },
-    {
       "ad": "Gaida",
       "slug": "Gaida",
       "kategori": "Gok_Cisimleri/Gezegenler",
@@ -370,20 +383,21 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Eminence]]",
-        "sira": 2,
+        "sira": "2",
         "renk": "#fffeeb",
         "sinif": "süper dünya",
         "halka": null,
-        "gravity": "1.2 g"
+        "gravity": "1.2 g",
+        "gun": "17 saat"
       },
       "baglantilar": [
         "Eminence"
       ],
       "ozet": "Yüzeyindeki toprakta yoğunlukla Kalsiyum Karbonat (CaCO3) bulunduğundan, bembeyaz görüntüsünü yer yer beliren yeşil ormanlar ve ufak az sayıda açık mavi okyanusları kaplayan Gaida, YYK kataloğuna göre Az yoğunlukta yaşam…",
       "klasor": null,
-      "imza": "3fc8705089e1",
+      "imza": "2d8cd53bfa8d",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Henya",
@@ -411,7 +425,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Henya]]",
-        "sira": 2,
+        "sira": "2",
         "renk": "#f3bf30",
         "sinif": "kayalık",
         "halka": null
@@ -421,9 +435,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "febcbf30e5b2",
+      "imza": "1626c9b3abb1",
       "ilk_yayin": "2026-10-13",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Henya - III",
@@ -435,7 +449,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Henya]]",
-        "sira": 3,
+        "sira": "3",
         "renk": "#82aff7",
         "sinif": "süper dünya",
         "halka": null
@@ -445,9 +459,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "beda483313de",
+      "imza": "e57d569a57f4",
       "ilk_yayin": "2026-10-13",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Jüpiter",
@@ -461,16 +475,16 @@
         "sinif": "gaz devi",
         "halka": null,
         "sistem": "[[Sol]]",
-        "sira": 5
+        "sira": "5"
       },
       "baglantilar": [
         "Sol"
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "fb29f6a157da",
+      "imza": "08a3d16fdd77",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Locket",
@@ -482,7 +496,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Andia]]",
-        "sira": 3,
+        "sira": "3",
         "renk": "#47ab11",
         "sinif": "kayalık",
         "halka": null
@@ -492,9 +506,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "e2e673914528",
+      "imza": "d4653c28eee2",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Luna",
@@ -507,7 +521,7 @@
       "ozellikler": {
         "sistem": "[[Sol]]",
         "gezegen": "[[Dünya]]",
-        "sira": 1,
+        "sira": "1",
         "renk": null,
         "sinif": "kayalık",
         "halka": null
@@ -518,9 +532,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "af68227053a7",
+      "imza": "c17155c2bc3e",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Mars",
@@ -532,7 +546,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 4,
+        "sira": "4",
         "renk": "#c46231",
         "sinif": "kayalık",
         "halka": null
@@ -542,9 +556,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "636e86fb8ea7",
+      "imza": "dc71835612fe",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Merkez Cumhuriyeti",
@@ -580,7 +594,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 1,
+        "sira": "1",
         "renk": "#969696",
         "sinif": "kayalık",
         "halka": null
@@ -590,9 +604,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "308309d82262",
+      "imza": "a4addba209e7",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Neptün",
@@ -604,7 +618,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 8,
+        "sira": "8",
         "renk": "#0068de",
         "sinif": "buz devi",
         "halka": null
@@ -614,9 +628,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "0d5706eff075",
+      "imza": "2eefab5dd012",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Pulsar Koloni Devleti",
@@ -628,7 +642,7 @@
       "aliases": [],
       "ozellikler": {
         "baskent": null,
-        "kurulus": 2208,
+        "kurulus": "2208",
         "kurucu": "[[Arya Tomokazu]]",
         "yonetim": null,
         "lider": null,
@@ -656,9 +670,9 @@
       ],
       "ozet": "Merkez Cumhuriyeti'nden sonra kurulan ilk büyük çaplı yıldızlararası devlet olan Pulsar Koloni Devleti, 2208 yılında Arya Tomokazu tarafından Andia, Kito ve Penton yıldızlarını barındıracak şekilde kurulmuştur. İlerleyen…",
       "klasor": "Pulsar Koloni Devleti",
-      "imza": "1cd5966a2000",
+      "imza": "f7a5cbffd5af",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Satürn",
@@ -670,7 +684,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 6,
+        "sira": "6",
         "renk": "#f7c923",
         "sinif": "gaz devi",
         "halka": "#f7d352"
@@ -680,9 +694,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "4d3185d31be7",
+      "imza": "7b0a9bb05d50",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Tau Ceti",
@@ -711,7 +725,7 @@
       "ozellikler": {
         "sistem": "[[Sol]]",
         "gezegen": "[[Satürn]]",
-        "sira": 1,
+        "sira": "1",
         "renk": "#ebc923",
         "sinif": "kayalık",
         "halka": null
@@ -722,9 +736,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "d85aa37475b2",
+      "imza": "1f705bc230c2",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Üç Yıldız Şehirleri",
@@ -760,7 +774,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 7,
+        "sira": "7",
         "renk": "#52c3f7",
         "sinif": "buz devi",
         "halka": "#52c3f7"
@@ -770,9 +784,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "68add7c01c33",
+      "imza": "df068a237630",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Venno",
@@ -814,7 +828,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 2,
+        "sira": "2",
         "renk": "#d4a420",
         "sinif": "kayalık",
         "halka": null
@@ -824,9 +838,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "61e531602d6b",
+      "imza": "5606261b699c",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-14"
+      "son_degisim": "2026-11-28"
     },
     {
       "ad": "Yıldız Ateşeliği",
@@ -857,6 +871,7 @@
     "roman/(1) Başlangıç (Tolya).md",
     "roman/(2) Aforoz (Kina).md",
     "roman/(3) Teklif ve Fırsat (Heng).md",
+    "roman/(4) Gerçekler (Tolya).md",
     "tarihce/Anahtar_Çatışması_(Tarihçe).md",
     "tarihce/Yolculuk_Başladığında_Galaksinin_durumu.md",
     "tarihce/İkilerin_Anlaşması_(Tarihçe).md",
@@ -868,8 +883,8 @@
     "wiki/Fraksiyonlar/Üç_Yıldız_Şehirleri.md",
     "wiki/Gok_Cisimleri/Gezegenler/Alice_-_I.md",
     "wiki/Gok_Cisimleri/Gezegenler/Dünya.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Earendil.md",
     "wiki/Gok_Cisimleri/Gezegenler/Eminence_-_IV.md",
-    "wiki/Gok_Cisimleri/Gezegenler/Erendil.md",
     "wiki/Gok_Cisimleri/Gezegenler/Gaida.md",
     "wiki/Gok_Cisimleri/Gezegenler/Henya_-_II.md",
     "wiki/Gok_Cisimleri/Gezegenler/Henya_-_III.md",

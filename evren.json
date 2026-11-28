@@ -173,6 +173,13 @@
         "renk": "#ffdd44"
         },
         {
+        "isim": "Rhiannon",
+        "x": -10, "y": 0.1, "z": 5.2,
+        "devlet": "Daytona Rejimi",
+        "tip": "M",
+        "renk": "#ffdd44"
+        },
+        {
         "isim": "Kito",
         "x": -8, "y": 4.2, "z": -5.2,
         "devlet": "Pulsar Koloni Devleti",
@@ -194,7 +201,7 @@
         "renk": "#ff9944"
         },
         {
-        "isim": "Kon",
+        "isim": "Seraphim",
         "x": -7.1, "y": -0.5, "z": -3.2,
         "devlet": "Pulsar Koloni Devleti",
         "tip": "M",
@@ -432,9 +439,9 @@
         { "yildiz1": "Andia", "yildiz2": "Kito"},
         { "yildiz1": "Penton", "yildiz2": "Kito"},
         { "yildiz1": "Andia", "yildiz2": "Penton"},
-        { "yildiz1": "Penton", "yildiz2": "Kon"},
-        { "yildiz1": "Andia", "yildiz2": "Kon"},
-        { "yildiz1": "Kon", "yildiz2": "Selton"},
+        { "yildiz1": "Penton", "yildiz2": "Seraphim"},
+        { "yildiz1": "Andia", "yildiz2": "Seraphim"},
+        { "yildiz1": "Seraphim", "yildiz2": "Selton"},
         { "yildiz1": "Andia", "yildiz2": "Eshelon"},
         { "yildiz1": "Alfa Zemura", "yildiz2": "Eshelon"},
         { "yildiz1": "Beta Zemura", "yildiz2": "Nehir"},
@@ -455,7 +462,9 @@
         { "yildiz1": "Protela", "yildiz2": "Doka"},
         { "yildiz1": "Seira", "yildiz2": "Gama Kefir"},
         { "yildiz1": "Seira", "yildiz2": "Beta Zemura"},
-        { "yildiz1": "Eshelon", "yildiz2": "Selton"}
+        { "yildiz1": "Eshelon", "yildiz2": "Selton"},
+        { "yildiz1": "Rhiannon", "yildiz2": "Tadil"},
+        { "yildiz1": "Rhiannon", "yildiz2": "Daytona"}
 
     ]
 }
