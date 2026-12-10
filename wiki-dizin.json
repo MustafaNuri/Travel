@@ -442,7 +442,7 @@
         "baglilik@5": "[[Daytona Rejimi]]",
         "kurulus": 2179,
         "kurucu": null,
-        "yonetim": null,
+        "yonetim": "Oligarşi",
         "lider": null,
         "ekonomi": null,
         "iklim": "Kurak, Sıcak"
@@ -455,7 +455,7 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "89c7eccd3c2a",
+      "imza": "1188c3cab043",
       "ilk_yayin": "2026-12-10",
       "son_degisim": "2026-12-10"
     },
