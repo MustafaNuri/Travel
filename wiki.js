@@ -110,15 +110,33 @@ function satirIci(metin, eskiKategori) {
         .replace(/==([^=\n]+)==/g, "<mark>$1</mark>");
 }
 
-/** Frontmatter değerini HTML'e çevirir; sonu " @4" ile biten değerler 4. bölüm spoiler'ıdır */
+/** Değerin sonundaki bölüm işaretini ayırır: "X @4" -> 4. bölümden sonra, "X @<5" -> 5. bölüme kadar geçerli */
+function isaretAyir(v) {
+    const s = String(v), m = s.match(/^(.*?)\s+@(<?)(\d+)$/);
+    return m ? { s: m[1], once: m[2] === "<", bolum: +m[3] } : { s, once: false, bolum: null };
+}
+
+/** Frontmatter değerini HTML'e çevirir.
+ *  "X @4"  : 4. bölüm spoiler'ı (okur 4. bölüme gelene kadar bulanık).
+ *  "X @<5" : 5. bölüme kadar geçerli değer. Aynı alana "Y @5" de yazılırsa okur 5. bölümü
+ *            okuyana kadar yalnızca X'i, sonra Y'yi ve altında "5. bölüme kadar: X" notunu görür. */
 function degerHtml(v) {
-    if (Array.isArray(v)) return v.map(degerHtml).join(", ");
-    if (v === null || v === undefined || v === "") return "—";
-    let s = String(v), bolum = null;
-    const m = s.match(/^(.*?)\s+@(\d+)$/);
-    if (m) { s = m[1]; bolum = +m[2]; }
-    const html = satirIci(esc(s));
-    return bolum ? `<span class="spoiler-satir" data-bolum="${bolum}" title="${bolum}. bölüm spoiler'ı — göstermek için tıkla">${html}</span>` : html;
+    const ogeler = [].concat(v ?? []).filter(x => x !== null && x !== undefined && x !== "").map(isaretAyir);
+    if (!ogeler.length) return "—";
+    if (!ogeler.some(o => o.once)) {
+        return ogeler.map(o => {
+            const html = satirIci(esc(o.s));
+            return o.bolum ? `<span class="spoiler-satir" data-bolum="${o.bolum}" title="${o.bolum}. bölüm spoiler'ı — göstermek için tıkla">${html}</span>` : html;
+        }).join(", ");
+    }
+    // Bölüme göre değişen değer: güncel değerler önde, eski (@<N) değerler sonda
+    const sirali = [...ogeler.filter(o => !o.once), ...ogeler.filter(o => o.once)];
+    return `<span class="degisen">${sirali.map(o => {
+        const html = satirIci(esc(o.s));
+        if (o.once) return `<span class="dg-oge dg-once" data-once="${o.bolum}">${html}</span>`;
+        if (o.bolum) return `<span class="dg-oge dg-sonra" data-sonra="${o.bolum}">${html}</span>`;
+        return `<span class="dg-oge aktif">${html}</span>`;
+    }).join("")}</span>`;
 }
 
 // ---- Markdown --------------------------------------------------------------
@@ -162,6 +180,13 @@ function spoilerlariUygula() {
     document.querySelectorAll("[data-bolum]").forEach(el => {
         el.classList.toggle("acik", el.dataset.elle === "1" || +el.dataset.bolum <= b);
     });
+    // Bölüme göre değişen değerler (bkz. degerHtml)
+    document.querySelectorAll(".dg-once").forEach(el => {
+        const gecti = +el.dataset.once <= b;
+        el.classList.toggle("aktif", !gecti);
+        el.classList.toggle("gecmis", gecti);
+    });
+    document.querySelectorAll(".dg-sonra").forEach(el => el.classList.toggle("aktif", +el.dataset.sonra <= b));
 }
 document.addEventListener("click", (e) => {
     const sp = e.target.closest(".spoiler-ort, .spoiler-satir:not(.acik)");
@@ -860,7 +885,7 @@ async function maddeSayfasi(madde, kategori) {
 }
 
 // ---- Liste sayfaları --------------------------------------------------------
-const sistemAdiCoz = (v) => { const s = [].concat(v || [])[0]; return s ? String(s).replace(/[\[\]]/g, "").split("|")[0].trim() : null; };
+const sistemAdiCoz = (v) => { const s = [].concat(v || [])[0]; return s ? isaretAyir(s).s.replace(/[\[\]]/g, "").split("|")[0].trim() : null; };
 
 /** Bir listedeki kayıtlar: {ad, grup, alt, renk} — sadece yayımlanmış maddeler ve evren.json'daki adlar */
 function listeKayitlari(k) {
