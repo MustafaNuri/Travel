@@ -5,9 +5,9 @@
       "ad": "Başlangıç",
       "pov": "Tolya",
       "dosya": "roman/(1) Başlangıç (Tolya).md",
-      "imza": "464efd993f9c",
+      "imza": "728d5641e627",
       "ilk_yayin": "2026-08-21",
-      "son_degisim": "2026-10-10"
+      "son_degisim": "2026-12-10"
     },
     {
       "no": 2,
@@ -437,8 +437,9 @@
       "ozellikler": {
         "gezegen": "[[Gaida]]",
         "sistem": "[[Eminence]]",
-        "baglilik": "|2-\r\n    - \"[[Yıldız Ateşeliği]] @<5\"\r\n    - \"[[Daytona Rejimi]] @5\"",
         "nufus": "1300000",
+        "baglilik": "[[Yıldız Ateşeliği]]",
+        "baglilik@5": "[[Daytona Rejimi]]",
         "kurulus": 2179,
         "kurucu": null,
         "yonetim": null,
@@ -454,7 +455,7 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "7582972ccff9",
+      "imza": "89c7eccd3c2a",
       "ilk_yayin": "2026-12-10",
       "son_degisim": "2026-12-10"
     },

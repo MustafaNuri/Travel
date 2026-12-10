@@ -152,12 +152,12 @@ body.wiki-sayfasi { background-color: #07090f; }
 .spoiler-satir { filter: blur(5px); cursor: pointer; transition: filter .25s; }
 .spoiler-satir.acik { filter: none; cursor: auto; }
 
-/* Bölüme göre değişen değer: "X @<5" 5. bölüme kadar, "Y @5" 5. bölümden sonra geçerli (wiki.js degerHtml) */
+/* Bölüme göre değişen değer: "alan" + "alan@5" ya da "X @<5" / "Y @5" (wiki.js ekAlanlar, degerHtml) */
 .dg-oge { display: none; }
 .dg-oge.aktif { display: inline; }
 .dg-oge.aktif ~ .dg-oge.aktif::before { content: ", "; }
 .dg-oge.gecmis { display: block; margin-top: 3px; font-size: 0.78em; color: var(--soluk); }
-.dg-oge.gecmis::before { content: attr(data-once) ". bölüme kadar: "; }
+.dg-oge.gecmis::before { content: attr(data-son) ". bölüme kadar: "; }
 .dg-oge.gecmis a { color: inherit; text-decoration: underline dotted; }
 
 /* ---------- Bilgi kutusu ---------- */

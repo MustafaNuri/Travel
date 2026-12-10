@@ -7,7 +7,7 @@
 const DEVLET_RENK = {};          // evren.json'daki "devletler" bölümünden doldurulur (harita ile ortak)
 const ETIKET = {                  // frontmatter anahtarı -> bilgi kutusu etiketi
     baskent: "Başkent", yasam_barindiran: "Yaşam barındıran", nufus: "Nüfus",
-    dogum: "Doğum", olum: "Ölüm", sistem: "Sistem", gravity: "Yerçekimi", yercekimi: "Yerçekimi",
+    dogum: "Doğum", olum: "Ölüm", dogum_yeri: "Doğum yeri", olum_yeri: "Ölüm yeri", sistem: "Sistem", gravity: "Yerçekimi", yercekimi: "Yerçekimi",
     kurulus: "Kuruluş", kurucu: "Kurucu", lider: "Lider", meslek: "Meslek", uyruk: "Uyruk",
     bagli: "Bağlılık", baglilik: "Bağlılık", yas: "Yaş", atmosfer: "Atmosfer", iklim: "İklim",
     gelistirilme: "Geliştirilme", gelistiren: "Geliştiren", durum: "Durum", unvan: "Unvan",
@@ -116,10 +116,6 @@ function isaretAyir(v) {
     return m ? { s: m[1], once: m[2] === "<", bolum: +m[3] } : { s, once: false, bolum: null };
 }
 
-/** Frontmatter değerini HTML'e çevirir.
- *  "X @4"  : 4. bölüm spoiler'ı (okur 4. bölüme gelene kadar bulanık).
- *  "X @<5" : 5. bölüme kadar geçerli değer. Aynı alana "Y @5" de yazılırsa okur 5. bölümü
- *            okuyana kadar yalnızca X'i, sonra Y'yi ve altında "5. bölüme kadar: X" notunu görür. */
 /** Değeri öğelere ayırır. Gerçek YAML listesi ya da Obsidian'ın metin alanına yazılmış
  *  "- X\n- Y" biçimindeki liste (her satır "-" ile başlıyorsa) aynı şekilde okunur. */
 function ogelereAyir(v) {
@@ -131,6 +127,11 @@ function ogelereAyir(v) {
     }).filter(x => x !== null && x !== undefined && x !== "");
 }
 
+/** Frontmatter değerini HTML'e çevirir.
+ *  "X @4"  : 4. bölüm spoiler'ı (okur 4. bölüme gelene kadar bulanık).
+ *  "X @<5" : 5. bölüme kadar geçerli değer. Aynı alana "Y @5" de yazılırsa okur 5. bölümü
+ *            okuyana kadar yalnızca X'i, sonra Y'yi ve altında "5. bölüme kadar: X" notunu görür.
+ *  Obsidian'da linkler bozulmasın diye aynı şey alan adıyla da yazılabilir: "baglilik" + "baglilik@5" (bkz. ekAlanlar). */
 function degerHtml(v) {
     const ogeler = ogelereAyir(v).map(isaretAyir);
     if (!ogeler.length) return "—";
@@ -142,12 +143,18 @@ function degerHtml(v) {
     }
     // Bölüme göre değişen değer: güncel değerler önde, eski (@<N) değerler sonda
     const sirali = [...ogeler.filter(o => !o.once), ...ogeler.filter(o => o.once)];
-    return `<span class="degisen">${sirali.map(o => {
-        const html = satirIci(esc(o.s));
-        if (o.once) return `<span class="dg-oge dg-once" data-once="${o.bolum}">${html}</span>`;
-        if (o.bolum) return `<span class="dg-oge dg-sonra" data-sonra="${o.bolum}">${html}</span>`;
-        return `<span class="dg-oge aktif">${html}</span>`;
-    }).join("")}</span>`;
+    return zamanliHtml(sirali.map(o => ({
+        html: satirIci(esc(o.s)),
+        bas: o.once || !o.bolum ? 0 : o.bolum,
+        son: o.once ? o.bolum : Infinity
+    })));
+}
+
+/** Bölüm aralığına göre görünen parçalar: [{html, bas, son}] — okur bas <= b < son ise güncel,
+ *  son <= b ise "N. bölüme kadar" notu, b < bas ise hiç görünmez (spoilerlariUygula ayarlar) */
+function zamanliHtml(parcalar) {
+    return `<span class="degisen">${parcalar.map(p =>
+        `<span class="dg-oge" data-bas="${p.bas}" data-son="${p.son === Infinity ? "" : p.son}">${p.html}</span>`).join("")}</span>`;
 }
 
 // ---- Markdown --------------------------------------------------------------
@@ -191,13 +198,12 @@ function spoilerlariUygula() {
     document.querySelectorAll("[data-bolum]").forEach(el => {
         el.classList.toggle("acik", el.dataset.elle === "1" || +el.dataset.bolum <= b);
     });
-    // Bölüme göre değişen değerler (bkz. degerHtml)
-    document.querySelectorAll(".dg-once").forEach(el => {
-        const gecti = +el.dataset.once <= b;
-        el.classList.toggle("aktif", !gecti);
-        el.classList.toggle("gecmis", gecti);
+    // Bölüme göre değişen değerler (bkz. degerHtml, zamanliHtml)
+    document.querySelectorAll(".dg-oge").forEach(el => {
+        const bas = +el.dataset.bas || 0, son = el.dataset.son ? +el.dataset.son : Infinity;
+        el.classList.toggle("aktif", bas <= b && b < son);
+        el.classList.toggle("gecmis", son <= b);
     });
-    document.querySelectorAll(".dg-sonra").forEach(el => el.classList.toggle("aktif", +el.dataset.sonra <= b));
 }
 document.addEventListener("click", (e) => {
     const sp = e.target.closest(".spoiler-ort, .spoiler-satir:not(.acik)");
@@ -286,10 +292,33 @@ function cipler(adlar) {
         return c ? `<a class="ib-cip" href="${c.url}">${esc(a)}</a>` : `<span class="ib-cip yok" title="${YAZILMADI}">${esc(a)}</span>`;
     }).join("")}</div>` : "";
 }
+/** Bilgi kutusu satırları. "alan@5" adlı özellik, "alan"ın 5. bölümden sonraki değeridir:
+ *    baglilik: "[[Yıldız Ateşeliği]]"     baglilik@5: "[[Daytona Rejimi]]"
+ *  Taban değer yoksa "alan@5" eski spoiler gibi davranır (5. bölüme kadar bulanık). */
 function ekAlanlar(oz, haric = []) {
     const bos = (v) => v === null || v === undefined || v === "" || (Array.isArray(v) && !v.length);
-    return Object.entries(oz || {}).filter(([k, v]) => !GIZLI_ALAN.has(k) && !haric.includes(k) && !bos(v))   // boş alanlar gösterilmez
-        .map(([k, v]) => [etiketle(k), degerHtml(v)]);
+    const gruplar = new Map();
+    for (const [k, v] of Object.entries(oz || {})) {
+        const m = k.match(/^(.+?)\s*@\s*(\d+)$/), taban = m ? m[1] : k;
+        if (GIZLI_ALAN.has(taban) || haric.includes(taban)) continue;
+        if (!gruplar.has(taban)) gruplar.set(taban, { deger: null, adimlar: [] });
+        const g = gruplar.get(taban);
+        if (!m) g.deger = v; else if (!bos(v)) g.adimlar.push({ bolum: +m[2], deger: v });
+    }
+    const duz = (v) => ogelereAyir(v).map(x => satirIci(esc(isaretAyir(x).s))).join(", ");
+    const satir = [];
+    for (const [k, g] of gruplar) {
+        g.adimlar.sort((a, b) => a.bolum - b.bolum);
+        if (!g.adimlar.length) { if (!bos(g.deger)) satir.push([etiketle(k), degerHtml(g.deger)]); continue; }
+        if (bos(g.deger)) {   // taban değer yok: sonradan açığa çıkan bilgi (spoiler)
+            satir.push([etiketle(k), g.adimlar.map(a => degerHtml(ogelereAyir(a.deger).map(x => `${x} @${a.bolum}`))).join(", ")]);
+            continue;
+        }
+        const parcalar = [{ html: duz(g.deger), bas: 0, son: g.adimlar[0].bolum }]
+            .concat(g.adimlar.map((a, i) => ({ html: duz(a.deger), bas: a.bolum, son: g.adimlar[i + 1]?.bolum ?? Infinity })));
+        satir.push([etiketle(k), zamanliHtml(parcalar.reverse())]);   // en yeni önde, eskiler notu olarak altta
+    }
+    return satir;
 }
 
 /** Devlet rengi: evren.json'daki yazımla (Yildiz Ateseligi) ya da nottaki yazımla (Yıldız Ateşeliği) */
