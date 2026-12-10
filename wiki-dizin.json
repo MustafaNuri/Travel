@@ -71,8 +71,22 @@
   ],
   "son_eklenenler": [
     {
+      "baslik": "Dover",
+      "url": "wiki.html?madde=Dover",
+      "tur": "gezegen",
+      "tarih": "2026-12-10",
+      "durum": "eklendi"
+    },
+    {
       "baslik": "Lyood",
       "url": "wiki.html?madde=Lyood",
+      "tur": "gezegen",
+      "tarih": "2026-12-10",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Pardis",
+      "url": "wiki.html?madde=Pardis",
       "tur": "gezegen",
       "tarih": "2026-12-10",
       "durum": "eklendi"
@@ -106,6 +120,13 @@
       "durum": "guncellendi"
     },
     {
+      "baslik": "Earendil",
+      "url": "wiki.html?madde=Earendil",
+      "tur": "gezegen",
+      "tarih": "2026-12-10",
+      "durum": "guncellendi"
+    },
+    {
       "baslik": "Gaida",
       "url": "wiki.html?madde=Gaida",
       "tur": "gezegen",
@@ -115,27 +136,6 @@
     {
       "baslik": "Henya - II",
       "url": "wiki.html?madde=Henya_-_II",
-      "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Henya - III",
-      "url": "wiki.html?madde=Henya_-_III",
-      "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Jüpiter",
-      "url": "wiki.html?madde=Jüpiter",
-      "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Locket",
-      "url": "wiki.html?madde=Locket",
       "tur": "gezegen",
       "tarih": "2026-12-10",
       "durum": "guncellendi"
@@ -276,6 +276,30 @@
       "son_degisim": "2026-10-09"
     },
     {
+      "ad": "Dover",
+      "slug": "Dover",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Dover.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Tau Ceti]]",
+        "sira": 4,
+        "renk": "#734300",
+        "sinif": "kayalık",
+        "halka": null
+      },
+      "baglantilar": [
+        "Tau Ceti"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "a479e46388c0",
+      "ilk_yayin": "2026-12-10",
+      "son_degisim": "2026-12-10"
+    },
+    {
       "ad": "Dünya",
       "slug": "Dünya",
       "kategori": "Gok_Cisimleri/Gezegenler",
@@ -288,14 +312,15 @@
         "sira": 3,
         "renk": "#0ca7fa",
         "sinif": "kayalık",
-        "halka": null
+        "halka": null,
+        "gravity": "1 g"
       },
       "baglantilar": [
         "Sol"
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "54f7f09238b5",
+      "imza": "88f9081043b8",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-10"
     },
@@ -309,20 +334,20 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Kito]]",
-        "sira": null,
+        "sira": 5,
         "sinif": "kayalık",
         "halka": null,
         "renk": "#9c5800",
-        "gravity": "0.82"
+        "gravity": "0.82 g"
       },
       "baglantilar": [
         "Kito"
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "102a9ad2ec5e",
+      "imza": "d0ff62a8f91e",
       "ilk_yayin": "2026-11-28",
-      "son_degisim": "2026-11-28"
+      "son_degisim": "2026-12-10"
     },
     {
       "ad": "Eminence",
@@ -666,6 +691,30 @@
       "son_degisim": "2026-12-10"
     },
     {
+      "ad": "Pardis",
+      "slug": "Pardis",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Pardis.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Tau Ceti]]",
+        "sira": 3,
+        "renk": "#00bf50",
+        "sinif": "süper dünya",
+        "halka": null
+      },
+      "baglantilar": [
+        "Tau Ceti"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "c6352e814bee",
+      "ilk_yayin": "2026-12-10",
+      "son_degisim": "2026-12-10"
+    },
+    {
       "ad": "Pulsar Koloni Devleti",
       "slug": "Pulsar_Koloni_Devleti",
       "kategori": "Fraksiyonlar",
@@ -836,9 +885,9 @@
       "ozellikler": {
         "sistem": "[[Eminence]]",
         "gezegen": "[[Eminence - IV]]",
-        "sira": null,
-        "renk": null,
-        "sinif": null,
+        "sira": 4,
+        "renk": "#ced900",
+        "sinif": "kayalık",
         "halka": null,
         "gravity": "0.65 g"
       },
@@ -851,9 +900,9 @@
       ],
       "ozet": "Eminence yıldızının 4. gaz devi gezegeninin bir uydusu olan Venno, Yıldız Ateşeliği sınırları içerisinde bulunmaktadır. Uydu üzerinde çeşitli irili ufaklı yerleşimler olsa da asıl ününü barındırdığı Venno Üniversitesi'ne…",
       "klasor": null,
-      "imza": "61b299ddb9d1",
+      "imza": "bafdde4bf4cc",
       "ilk_yayin": "2026-10-08",
-      "son_degisim": "2026-10-09"
+      "son_degisim": "2026-12-10"
     },
     {
       "ad": "Venüs",
@@ -919,6 +968,7 @@
     "wiki/Fraksiyonlar/Yıldız_Ateşeliği.md",
     "wiki/Fraksiyonlar/Üç_Yıldız_Şehirleri.md",
     "wiki/Gok_Cisimleri/Gezegenler/Alice_-_I.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Dover.md",
     "wiki/Gok_Cisimleri/Gezegenler/Dünya.md",
     "wiki/Gok_Cisimleri/Gezegenler/Earendil.md",
     "wiki/Gok_Cisimleri/Gezegenler/Eminence_-_IV.md",
@@ -932,6 +982,7 @@
     "wiki/Gok_Cisimleri/Gezegenler/Mars.md",
     "wiki/Gok_Cisimleri/Gezegenler/Merkür.md",
     "wiki/Gok_Cisimleri/Gezegenler/Neptün.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Pardis.md",
     "wiki/Gok_Cisimleri/Gezegenler/Satürn.md",
     "wiki/Gok_Cisimleri/Gezegenler/Titan.md",
     "wiki/Gok_Cisimleri/Gezegenler/Uranüs.md",
