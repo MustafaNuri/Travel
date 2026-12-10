@@ -73,7 +73,7 @@
     {
       "baslik": "Dover",
       "url": "wiki.html?madde=Dover",
-      "tur": "gezegen",
+      "tur": "uydu",
       "tarih": "2026-12-10",
       "durum": "eklendi"
     },
@@ -88,6 +88,34 @@
       "baslik": "Pardis",
       "url": "wiki.html?madde=Pardis",
       "tur": "gezegen",
+      "tarih": "2026-12-10",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Tau Ceti - IV",
+      "url": "wiki.html?madde=Tau_Ceti_-_IV",
+      "tur": "gezegen",
+      "tarih": "2026-12-10",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Gaida Şehri",
+      "url": "wiki.html?madde=Gaida_Şehri",
+      "tur": "sehir",
+      "tarih": "2026-12-10",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Locket Şehri",
+      "url": "wiki.html?madde=Locket_Şehri",
+      "tur": "sehir",
+      "tarih": "2026-12-10",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Pardis Şehri",
+      "url": "wiki.html?madde=Pardis_Şehri",
+      "tur": "sehir",
       "tarih": "2026-12-10",
       "durum": "eklendi"
     },
@@ -108,34 +136,6 @@
     {
       "baslik": "Alice - I",
       "url": "wiki.html?madde=Alice_-_I",
-      "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Dünya",
-      "url": "wiki.html?madde=Dünya",
-      "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Earendil",
-      "url": "wiki.html?madde=Earendil",
-      "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Gaida",
-      "url": "wiki.html?madde=Gaida",
-      "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Henya - II",
-      "url": "wiki.html?madde=Henya_-_II",
       "tur": "gezegen",
       "tarih": "2026-12-10",
       "durum": "guncellendi"
@@ -280,22 +280,24 @@
       "slug": "Dover",
       "kategori": "Gok_Cisimleri/Gezegenler",
       "dosya": "wiki/Gok_Cisimleri/Gezegenler/Dover.md",
-      "tur": "gezegen",
+      "tur": "uydu",
       "ilk_bolum": null,
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Tau Ceti]]",
+        "gezegen": "[[Tau Ceti - IV]]",
         "sira": 4,
         "renk": "#734300",
         "sinif": "kayalık",
         "halka": null
       },
       "baglantilar": [
-        "Tau Ceti"
+        "Tau Ceti",
+        "Tau Ceti - IV"
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "a479e46388c0",
+      "imza": "c4a7e7994b31",
       "ilk_yayin": "2026-12-10",
       "son_degisim": "2026-12-10"
     },
@@ -425,6 +427,37 @@
       "son_degisim": "2026-12-10"
     },
     {
+      "ad": "Gaida Şehri",
+      "slug": "Gaida_Şehri",
+      "kategori": "Sehirler",
+      "dosya": "wiki/Sehirler/Gaida_Şehri.md",
+      "tur": "sehir",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "gezegen": "[[Gaida]]",
+        "sistem": "[[Eminence]]",
+        "baglilik": "[[Yıldız Ateşeliği]]",
+        "nufus": "1300000",
+        "kurulus": 2179,
+        "kurucu": null,
+        "yonetim": null,
+        "lider": null,
+        "ekonomi": null,
+        "iklim": "Kurak, Sıcak"
+      },
+      "baglantilar": [
+        "Gaida",
+        "Eminence",
+        "Yıldız Ateşeliği"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "b64f5c5f8ac4",
+      "ilk_yayin": "2026-12-10",
+      "son_degisim": "2026-12-10"
+    },
+    {
       "ad": "Henya",
       "slug": "Henya",
       "kategori": "Gok_Cisimleri/Yildizlar",
@@ -533,6 +566,38 @@
       "klasor": null,
       "imza": "e2e673914528",
       "ilk_yayin": "2026-10-09",
+      "son_degisim": "2026-12-10"
+    },
+    {
+      "ad": "Locket Şehri",
+      "slug": "Locket_Şehri",
+      "kategori": "Sehirler",
+      "dosya": "wiki/Sehirler/Locket_Şehri.md",
+      "tur": "sehir",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "gezegen": "[[Locket]]",
+        "sistem": "[[Andia]]",
+        "baglilik": "[[Pulsar Koloni Devleti]]",
+        "nufus": "5000000",
+        "kurulus": 2180,
+        "kurucu": "[[Arya Tomokazu]]",
+        "yonetim": null,
+        "lider": null,
+        "ekonomi": null,
+        "iklim": "Ilıman, Soğuk"
+      },
+      "baglantilar": [
+        "Locket",
+        "Andia",
+        "Pulsar Koloni Devleti",
+        "Arya Tomokazu"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "a5823b2e1d83",
+      "ilk_yayin": "2026-12-10",
       "son_degisim": "2026-12-10"
     },
     {
@@ -715,6 +780,37 @@
       "son_degisim": "2026-12-10"
     },
     {
+      "ad": "Pardis Şehri",
+      "slug": "Pardis_Şehri",
+      "kategori": "Sehirler",
+      "dosya": "wiki/Sehirler/Pardis_Şehri.md",
+      "tur": "sehir",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "gezegen": "[[Pardis]]",
+        "sistem": "[[Tau Ceti]]",
+        "baglilik": "[[Merkez Cumhuriyeti]]",
+        "nufus": "35000000",
+        "kurulus": 2109,
+        "kurucu": null,
+        "yonetim": null,
+        "lider": null,
+        "ekonomi": null,
+        "iklim": "Ilıman"
+      },
+      "baglantilar": [
+        "Pardis",
+        "Tau Ceti",
+        "Merkez Cumhuriyeti"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "a605ce7b04ca",
+      "ilk_yayin": "2026-12-10",
+      "son_degisim": "2026-12-10"
+    },
+    {
       "ad": "Pulsar Koloni Devleti",
       "slug": "Pulsar_Koloni_Devleti",
       "kategori": "Fraksiyonlar",
@@ -798,6 +894,30 @@
       "klasor": null,
       "imza": "69baf5b1d39d",
       "ilk_yayin": "2026-10-08",
+      "son_degisim": "2026-12-10"
+    },
+    {
+      "ad": "Tau Ceti - IV",
+      "slug": "Tau_Ceti_-_IV",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Tau_Ceti_-_IV.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Tau Ceti]]",
+        "sira": 4,
+        "renk": "#c98000",
+        "sinif": "gaz devi",
+        "halka": null
+      },
+      "baglantilar": [
+        "Tau Ceti"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "0aaffdee14ed",
+      "ilk_yayin": "2026-12-10",
       "son_degisim": "2026-12-10"
     },
     {
@@ -984,6 +1104,7 @@
     "wiki/Gok_Cisimleri/Gezegenler/Neptün.md",
     "wiki/Gok_Cisimleri/Gezegenler/Pardis.md",
     "wiki/Gok_Cisimleri/Gezegenler/Satürn.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Tau_Ceti_-_IV.md",
     "wiki/Gok_Cisimleri/Gezegenler/Titan.md",
     "wiki/Gok_Cisimleri/Gezegenler/Uranüs.md",
     "wiki/Gok_Cisimleri/Gezegenler/Venno.md",
@@ -992,6 +1113,9 @@
     "wiki/Gok_Cisimleri/Yildizlar/Eminence.md",
     "wiki/Gok_Cisimleri/Yildizlar/Henya.md",
     "wiki/Gok_Cisimleri/Yildizlar/Tau_Ceti.md",
+    "wiki/Sehirler/Gaida_Şehri.md",
+    "wiki/Sehirler/Locket_Şehri.md",
+    "wiki/Sehirler/Pardis_Şehri.md",
     "wiki/Teknoloji/Antimadde_Motoru.md",
     "wiki/Teknoloji/Destek_Ayakkabısı.md"
   ]
