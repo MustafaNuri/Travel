@@ -437,7 +437,7 @@
       "ozellikler": {
         "gezegen": "[[Gaida]]",
         "sistem": "[[Eminence]]",
-        "baglilik": "  - \"[[Yıldız Ateşeliği]] @<4\"\n  - \"[[Daytona Rejimi]] @4\"",
+        "baglilik": "|2-\r\n    - \"[[Yıldız Ateşeliği]] @<4\"\r\n    - \"[[Daytona Rejimi]] @4\"",
         "nufus": "1300000",
         "kurulus": 2179,
         "kurucu": null,
@@ -454,7 +454,7 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "70dc816ab6f5",
+      "imza": "224a95cae9f1",
       "ilk_yayin": "2026-12-10",
       "son_degisim": "2026-12-10"
     },
