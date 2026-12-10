@@ -578,12 +578,18 @@
         "ekonomi": null
       },
       "baglantilar": [
+        "Dünya",
+        "Pardis",
         "Pardis Şehri",
+        "Tau Ceti",
+        "Dover",
+        "Epsilon Eridani",
+        "Hjloo",
         "Johan Foster"
       ],
-      "ozet": "",
+      "ozet": "Merkez Cumhuriyeti, insanlığın Dünya'dan ayrılmasıyla kolonize ettiği ilk dokuz yıldızdaki yerel yönetimlerin Pardis gezegeninde kurulan Pardis Şehri'inin yönetiminin etrafında toplanarak kurduğu devlettir. Kayıtlara ins…",
       "klasor": "Merkez Cumhuriyeti",
-      "imza": "8779793fbc89",
+      "imza": "a1c15b2f3740",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-10"
     },
@@ -709,13 +715,17 @@
       "tur": "yildiz",
       "ilk_bolum": null,
       "aliases": [],
-      "ozellikler": {},
-      "baglantilar": [],
+      "ozellikler": {
+        "gezegen": "[[Pardis]]"
+      },
+      "baglantilar": [
+        "Pardis"
+      ],
       "ozet": "Cumhuriyet'in Başkenti.",
       "klasor": null,
-      "imza": "16427ba4d004",
+      "imza": "69baf5b1d39d",
       "ilk_yayin": "2026-10-08",
-      "son_degisim": "2026-10-08"
+      "son_degisim": "2026-12-10"
     },
     {
       "ad": "Titan",
