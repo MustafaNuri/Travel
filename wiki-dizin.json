@@ -71,6 +71,13 @@
   ],
   "son_eklenenler": [
     {
+      "baslik": "Lyood",
+      "url": "wiki.html?madde=Lyood",
+      "tur": "gezegen",
+      "tarih": "2026-12-10",
+      "durum": "eklendi"
+    },
+    {
       "baslik": "Merkez Cumhuriyeti",
       "url": "wiki.html?madde=Merkez_Cumhuriyeti",
       "tur": "devlet",
@@ -130,13 +137,6 @@
       "baslik": "Locket",
       "url": "wiki.html?madde=Locket",
       "tur": "gezegen",
-      "tarih": "2026-12-10",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Luna",
-      "url": "wiki.html?madde=Luna",
-      "tur": "uydu",
       "tarih": "2026-12-10",
       "durum": "guncellendi"
     }
@@ -537,6 +537,30 @@
       "son_degisim": "2026-12-10"
     },
     {
+      "ad": "Lyood",
+      "slug": "Lyood",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Lyood.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Epsilon Eridani]]",
+        "sira": 2,
+        "renk": "#3169f8",
+        "sinif": "kayalık",
+        "halka": null
+      },
+      "baglantilar": [
+        "Epsilon Eridani"
+      ],
+      "ozet": "",
+      "klasor": null,
+      "imza": "b792f7f77fb9",
+      "ilk_yayin": "2026-12-10",
+      "son_degisim": "2026-12-10"
+    },
+    {
       "ad": "Mars",
       "slug": "Mars",
       "kategori": "Gok_Cisimleri/Gezegenler",
@@ -584,12 +608,12 @@
         "Tau Ceti",
         "Dover",
         "Epsilon Eridani",
-        "Hjloo",
+        "Lyood",
         "Johan Foster"
       ],
       "ozet": "Merkez Cumhuriyeti, insanlığın Dünya'dan ayrılmasıyla kolonize ettiği ilk dokuz yıldızdaki yerel yönetimlerin Pardis gezegeninde kurulan Pardis Şehri'inin yönetiminin etrafında toplanarak kurduğu devlettir. Kayıtlara ins…",
       "klasor": "Merkez Cumhuriyeti",
-      "imza": "a1c15b2f3740",
+      "imza": "43a2c5bd3dbe",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-10"
     },
@@ -904,6 +928,7 @@
     "wiki/Gok_Cisimleri/Gezegenler/Jüpiter.md",
     "wiki/Gok_Cisimleri/Gezegenler/Locket.md",
     "wiki/Gok_Cisimleri/Gezegenler/Luna.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Lyood.md",
     "wiki/Gok_Cisimleri/Gezegenler/Mars.md",
     "wiki/Gok_Cisimleri/Gezegenler/Merkür.md",
     "wiki/Gok_Cisimleri/Gezegenler/Neptün.md",
