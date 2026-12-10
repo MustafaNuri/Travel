@@ -120,8 +120,19 @@ function isaretAyir(v) {
  *  "X @4"  : 4. bölüm spoiler'ı (okur 4. bölüme gelene kadar bulanık).
  *  "X @<5" : 5. bölüme kadar geçerli değer. Aynı alana "Y @5" de yazılırsa okur 5. bölümü
  *            okuyana kadar yalnızca X'i, sonra Y'yi ve altında "5. bölüme kadar: X" notunu görür. */
+/** Değeri öğelere ayırır. Gerçek YAML listesi ya da Obsidian'ın metin alanına yazılmış
+ *  "- X\n- Y" biçimindeki liste (her satır "-" ile başlıyorsa) aynı şekilde okunur. */
+function ogelereAyir(v) {
+    return [].concat(v ?? []).flatMap(x => {
+        if (typeof x !== "string" || !x.includes("\n")) return [x];
+        const satirlar = x.split(/\r?\n/).filter(l => l.trim());
+        if (!satirlar.every(l => /^\s*-\s+/.test(l))) return [x];
+        return satirlar.map(l => l.replace(/^\s*-\s+/, "").trim().replace(/^(["'])(.*)\1$/, "$2"));
+    }).filter(x => x !== null && x !== undefined && x !== "");
+}
+
 function degerHtml(v) {
-    const ogeler = [].concat(v ?? []).filter(x => x !== null && x !== undefined && x !== "").map(isaretAyir);
+    const ogeler = ogelereAyir(v).map(isaretAyir);
     if (!ogeler.length) return "—";
     if (!ogeler.some(o => o.once)) {
         return ogeler.map(o => {
@@ -885,7 +896,7 @@ async function maddeSayfasi(madde, kategori) {
 }
 
 // ---- Liste sayfaları --------------------------------------------------------
-const sistemAdiCoz = (v) => { const s = [].concat(v || [])[0]; return s ? isaretAyir(s).s.replace(/[\[\]]/g, "").split("|")[0].trim() : null; };
+const sistemAdiCoz = (v) => { const s = ogelereAyir(v)[0]; return s ? isaretAyir(s).s.replace(/[\[\]]/g, "").split("|")[0].trim() : null; };
 
 /** Bir listedeki kayıtlar: {ad, grup, alt, renk} — sadece yayımlanmış maddeler ve evren.json'daki adlar */
 function listeKayitlari(k) {
