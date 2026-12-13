@@ -4,4 +4,4 @@
 
 ## Tarihçe
 
-Cumhuriyet'in koloniciliği istemeyerek de olsa serbest bıraktığı ilk dönemde [[Anahtar]] ve [[Sirius]] yıldızlarının yaşama karşı düşman çevresini geçen kolonistler, Eminence çevresine üsler kurmuş ve bugün kurulan şehirlerin temellerini atmışlardır.
+Cumhuriyet'in koloniciliği istemeyerek de olsa serbest bıraktığı ilk dönemde [[Anahtar]] ve [[Sirius]] yıldızlarının yaşama elverişsiz zorlu koşullarını atlatabilen kolonistler, Eminence çevresine üsler kurmuş ve bugün kurulan şehirlerin temellerini atmışlardır. Her ne kadar Gaida ve Venno yaşam bakımından bereketli gök cisimleri olmasa da, insan yaşamına görece elverişli koşulları sayesinde tekrardan başlayan kolonicilik akımında Eminence'in bir geçiş bölgesi olmasına vesile olmuştur.
