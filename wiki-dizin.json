@@ -385,15 +385,16 @@
       },
       "baglantilar": [
         "Bilinen Galaksi",
+        "YYK Yıldız Kataloğu",
         "Yıldız Ateşeliği",
         "Gaida",
         "Venno",
         "Anahtar",
         "Sirius"
       ],
-      "ozet": "Eminence Bilinen Galaksi'de ulaşım yollarını bağlaması nedeniyle önemli bir konuma sahip K tipi turuncu cücedir. İlk koloni zamanlarında eski katalog adından gelen WISE-08 olarak adlandırılan yıldıza \"itibar, saygınlık\" …",
+      "ozet": "Bilinen Galaksi'de ulaşım yollarını bağlaması nedeniyle önemli bir konuma sahip olan Eminence, YYK Yıldız Kataloğu'na göre K3V tipi turuncu cücedir. İlk koloni zamanlarında WISE-08 olarak adlandırılan yıldıza \"itibar, sa…",
       "klasor": null,
-      "imza": "8ff7345b3c52",
+      "imza": "fca5140c8321",
       "ilk_yayin": "2026-10-08",
       "son_degisim": "2026-12-13"
     },

@@ -1,6 +1,6 @@
 # Eminence Sistemi
 
-Eminence [[Bilinen Galaksi]]'de ulaşım yollarını bağlaması nedeniyle önemli bir konuma sahip K tipi turuncu cücedir. İlk koloni zamanlarında eski katalog adından gelen WISE-08 olarak adlandırılan yıldıza "itibar, saygınlık" anlamına gelen "Eminence" adı [[Yıldız Ateşeliği]] kurulduktan sonra verilmiştir. Eminence, Yıldız Ateşeliği sınırları içerisinde üzerinde yaşam barındıran gezegenlere sahip tek yıldız sistemidir. Bu gezegenler, [[Gaida]] gezegeni ve [[Venno]] uydusudur. Bu gezegenlerden Gaida Ateşelik'in başkentliğini yapmaktadır.
+[[Bilinen Galaksi]]'de ulaşım yollarını bağlaması nedeniyle önemli bir konuma sahip olan Eminence, [[YYK Yıldız Kataloğu]]'na göre K3V tipi turuncu cücedir. İlk koloni zamanlarında WISE-08 olarak adlandırılan yıldıza "itibar, saygınlık" anlamına gelen "Eminence" adı [[Yıldız Ateşeliği]] kurulduktan sonra verilmiştir. Eminence, Yıldız Ateşeliği sınırları içerisinde üzerinde yaşam barındıran gezegenlere sahip tek yıldız sistemidir. Bu gezegenler, [[Gaida]] gezegeni ve [[Venno]] uydusudur. Bu gezegenlerden Gaida Ateşelik'in başkentliğini yapmaktadır.
 
 ## Tarihçe
 
