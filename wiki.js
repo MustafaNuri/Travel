@@ -12,8 +12,15 @@ const ETIKET = {                  // frontmatter anahtarı -> bilgi kutusu etike
     bagli: "Bağlılık", baglilik: "Bağlılık", yas: "Yaş", atmosfer: "Atmosfer", iklim: "İklim",
     gelistirilme: "Geliştirilme", gelistiren: "Geliştiren", durum: "Durum", unvan: "Unvan",
     gezegen: "Bağlı olduğu gezegen", yonetim: "Yönetim biçimi", ekonomi: "Ekonomi / Ana kaynak",
-    sinif: "Sınıf", yapi: "Yapı", halka: "Halka", sira: "Yörünge sırası"
+    sinif: "Sınıf", yapi: "Yapı", halka: "Halka", sira: "Yörünge sırası",
+    // yıldız alanları
+    tayf: "Tayf tipi", yildiz_turu: "Yıldız türü", sicaklik: "Yüzey sıcaklığı", kutle: "Kütle", cap: "Çap",
+    parlaklik: "Parlaklık", mutlak_kadir: "Mutlak kadir", etkinlik: "Etkinlik", degisken: "Değişken yıldız",
+    yasanabilir_bolge: "Yaşanabilir bölge", gezegen_sayisi: "Toplam gezegen", kusak: "Asteroit kuşağı",
+    ilk_insan_ulasimi: "İlk insan ulaşımı", kolonilesme: "Kolonileşme"
 };
+// Yıldız notlarındaki sayısal alanların birimi (yalnızca yıldız kutusunda; "yas" karakterlerde yıl demek)
+const YILDIZ_BIRIM = { sicaklik: "K", kutle: "M☉", cap: "R☉", parlaklik: "L☉", yas: "milyar yıl", yasanabilir_bolge: "AB" };
 const DEVLET_ALAN_SIRASI = ["baskent", "kurulus", "kurucu", "yonetim", "lider", "nufus", "ekonomi"];
 const GIZLI_ALAN = new Set(["evren_adi", "tags", "cssclasses", "resim", "alt_baslik", "renk", "boyut"]);
 const TUR_AD = {
@@ -684,7 +691,7 @@ function sistemBolumu(s, vurgu) {
     const gezegen = sistemGezegenleri(s), uydu = sistemUydulari(s, gezegen);
     if (!gezegen.length && !uydu.length) return bolum("Sistem", `<p class="mini-not" style="text-align:left">Kayıtlı gezegen yok.</p>`);
     const g = gezegen.length ? `<p class="mini-not" style="text-align:left;margin:0 0 6px">Gezegenler (${gezegen.length})</p>${cipler(gezegen)}` : "";
-    const u = uydu.length ? `<p class="mini-not" style="text-align:left;margin:10px 0 6px">Uydular (${uydu.length})</p>${cipler(uydu.map(x => x.ad))}` : "";
+    const u = uydu.length ? `<p class="mini-not" style="text-align:left;margin:10px 0 6px">Önemli uydular (${uydu.length})</p>${cipler(uydu.map(x => x.ad))}` : "";
     return bolum("Sistem", g + u);
 }
 
@@ -795,12 +802,32 @@ function gokCismiKutusu(m, s) {
     </aside>`;
 }
 
+/** Yıldız alanlarını okura göre biçimlendirir: 0.78 -> "0,78 M☉", "0.45 - 0.75" -> "0,45 - 0,75 AB", true -> "Evet" */
+function yildizAlanlariniBicimle(oz) {
+    const sayi = (x) => Number(x).toLocaleString("tr-TR", { maximumFractionDigits: 3 });
+    const SAYISAL = new Set([...Object.keys(YILDIZ_BIRIM), "mutlak_kadir"]);   // yıllar (kolonileşme vb.) "2.201" olmasın
+    const sonuc = {};
+    for (const [k, v] of Object.entries(oz)) {
+        const taban = k.replace(/\s*@\s*\d+$/, "");
+        let d = v;
+        if (typeof v === "boolean") d = v ? "Evet" : "Hayır";
+        else if (SAYISAL.has(taban) && (typeof v === "number" || typeof v === "string") && /^\s*-?\d+([.,]\d+)?(\s*[-–]\s*-?\d+([.,]\d+)?)?\s*$/.test(String(v))) {
+            d = String(v).replace(/-?\d+([.,]\d+)?/g, x => sayi(x.replace(",", "."))).trim();
+            if (YILDIZ_BIRIM[taban]) d += " " + YILDIZ_BIRIM[taban];
+        }
+        sonuc[k] = d;
+    }
+    return sonuc;
+}
+
 function yildizKutusu(s, m) {
-    const oz = m?.ozellikler || {};
+    const oz = yildizAlanlariniBicimle(m?.ozellikler || {});
     const uzaklik = Math.hypot(s.x, s.y, s.z);
+    const notta = (alan) => Object.keys(oz).some(k => k.replace(/\s*@\s*\d+$/, "") === alan && oz[k] !== null && oz[k] !== "");
     const genel = satirlar([
-        ["Bağlılık", devletHtml(s.devlet)],
-        ["Yıldız sınıfı", sinifHtml(s.tip)],
+        // notta bağlılık ya da tayf yazılıysa onlar gösterilir (bölüme göre değişen değer de çalışsın diye)
+        ...(notta("baglilik") ? [] : [["Bağlılık", devletHtml(s.devlet)]]),
+        ...(notta("tayf") ? [] : [["Yıldız sınıfı", sinifHtml(s.tip)]]),
         ["Sol'a uzaklık", s.isim === "Sol" ? "—" : `${uzaklik.toFixed(2)} ışık yılı`],
         ...(esi(s) ? [["Eş yıldız", linkHtml(esi(s), esi(s))]] : []),
         ...ekAlanlar(oz)
