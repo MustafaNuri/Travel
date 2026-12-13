@@ -99,13 +99,6 @@
       "durum": "guncellendi"
     },
     {
-      "baslik": "Dünya",
-      "url": "wiki.html?madde=Dünya",
-      "tur": "gezegen",
-      "tarih": "2026-12-13",
-      "durum": "guncellendi"
-    },
-    {
       "baslik": "Earendil",
       "url": "wiki.html?madde=Earendil",
       "tur": "gezegen",
@@ -116,6 +109,13 @@
       "baslik": "Gaida",
       "url": "wiki.html?madde=Gaida",
       "tur": "gezegen",
+      "tarih": "2026-12-13",
+      "durum": "guncellendi"
+    },
+    {
+      "baslik": "Venno",
+      "url": "wiki.html?madde=Venno",
+      "tur": "uydu",
       "tarih": "2026-12-13",
       "durum": "guncellendi"
     },
@@ -134,30 +134,14 @@
       "durum": "guncellendi"
     },
     {
-      "baslik": "Jüpiter",
-      "url": "wiki.html?madde=Jüpiter",
+      "baslik": "Locket",
+      "url": "wiki.html?madde=Locket",
       "tur": "gezegen",
       "tarih": "2026-12-13",
       "durum": "guncellendi"
     }
   ],
   "maddeler": [
-    {
-      "ad": "Alice",
-      "slug": "Alice",
-      "kategori": "Gok_Cisimleri/Yildizlar",
-      "dosya": "wiki/Gok_Cisimleri/Yildizlar/Alice.md",
-      "tur": "yildiz",
-      "ilk_bolum": null,
-      "aliases": [],
-      "ozellikler": {},
-      "baglantilar": [],
-      "ozet": "",
-      "klasor": null,
-      "imza": "1185d44cbd78",
-      "ilk_yayin": "2026-10-13",
-      "son_degisim": "2026-10-13"
-    },
     {
       "ad": "Alice - I",
       "slug": "Alice_-_I",
@@ -321,7 +305,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "0a6c235e529f",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -417,7 +401,7 @@
         "Eminence"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Eminence",
       "imza": "ed979046a551",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-10-09"
@@ -443,7 +427,7 @@
         "Eminence"
       ],
       "ozet": "Yüzeyindeki toprakta yoğunlukla Kalsiyum Karbonat (CaCO3) bulunduğundan, bembeyaz görüntüsünü yer yer beliren yeşil ormanlar ve ufak az sayıda açık mavi okyanusları kaplayan Gaida, YYK kataloğuna göre Az yoğunlukta yaşam…",
-      "klasor": null,
+      "klasor": "Eminence",
       "imza": "2d8cd53bfa8d",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -563,7 +547,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "08a3d16fdd77",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -645,7 +629,7 @@
         "Dünya"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "c17155c2bc3e",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -693,7 +677,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "dc71835612fe",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -750,7 +734,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "a4addba209e7",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -774,7 +758,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "2eefab5dd012",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -895,7 +879,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "7b0a9bb05d50",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -965,7 +949,7 @@
         "Satürn"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "1f705bc230c2",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -1013,7 +997,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "df068a237630",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -1043,7 +1027,7 @@
         "Eminence - IV"
       ],
       "ozet": "Eminence yıldızının 4. gaz devi gezegeninin bir uydusu olan Venno, Yıldız Ateşeliği sınırları içerisinde bulunmaktadır. Uydu üzerinde çeşitli irili ufaklı yerleşimler olsa da asıl ününü barındırdığı Venno Üniversitesi'ne…",
-      "klasor": null,
+      "klasor": "Eminence",
       "imza": "f5c4d49b2158",
       "ilk_yayin": "2026-10-08",
       "son_degisim": "2026-12-13"
@@ -1067,7 +1051,7 @@
         "Sol"
       ],
       "ozet": "",
-      "klasor": null,
+      "klasor": "Sol",
       "imza": "5606261b699c",
       "ilk_yayin": "2026-10-09",
       "son_degisim": "2026-12-13"
@@ -1133,7 +1117,6 @@
     "wiki/Gok_Cisimleri/Gezegenler/Uranüs.md",
     "wiki/Gok_Cisimleri/Gezegenler/Venno.md",
     "wiki/Gok_Cisimleri/Gezegenler/Venüs.md",
-    "wiki/Gok_Cisimleri/Yildizlar/Alice.md",
     "wiki/Gok_Cisimleri/Yildizlar/Eminence.md",
     "wiki/Gok_Cisimleri/Yildizlar/Henya.md",
     "wiki/Gok_Cisimleri/Yildizlar/Tau_Ceti.md",
