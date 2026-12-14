@@ -23,9 +23,9 @@
       "ad": "Teklif ve Fırsat",
       "pov": "Heng",
       "dosya": "roman/(3) Teklif ve Fırsat (Heng).md",
-      "imza": "5ab916804ce5",
+      "imza": "6bfac2613fdd",
       "ilk_yayin": "2026-08-19",
-      "son_degisim": "2026-12-13"
+      "son_degisim": "2026-12-14"
     },
     {
       "no": 4,
@@ -70,6 +70,20 @@
     }
   ],
   "son_eklenenler": [
+    {
+      "baslik": "Antimadde Motoru",
+      "url": "wiki.html?madde=Antimadde_Motoru",
+      "tur": "teknoloji",
+      "tarih": "2026-12-14",
+      "durum": "guncellendi"
+    },
+    {
+      "baslik": "Kısım 3: Teklif ve Fırsat",
+      "url": "roman.html#bolum-3",
+      "tur": "bolum",
+      "tarih": "2026-12-14",
+      "durum": "guncellendi"
+    },
     {
       "baslik": "Merkez Cumhuriyeti",
       "url": "wiki.html?madde=Merkez_Cumhuriyeti",
@@ -125,20 +139,6 @@
       "tur": "gezegen",
       "tarih": "2026-12-13",
       "durum": "guncellendi"
-    },
-    {
-      "baslik": "Henya - III",
-      "url": "wiki.html?madde=Henya_-_III",
-      "tur": "gezegen",
-      "tarih": "2026-12-13",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Locket",
-      "url": "wiki.html?madde=Locket",
-      "tur": "gezegen",
-      "tarih": "2026-12-13",
-      "durum": "guncellendi"
     }
   ],
   "maddeler": [
@@ -179,6 +179,10 @@
         "Dünya",
         "Sol",
         "Vermis Geçitleri",
+        "ABD",
+        "Türkiye",
+        "Feza Projesi",
+        "Bilinen Galaksi",
         "Daytona - II",
         "Daytona Rejimi",
         "Rhiannon - II",
@@ -189,11 +193,11 @@
         "Anahtar - I",
         "Yıldız Ateşeliği"
       ],
-      "ozet": "Bu motor bulunduktan sonra her ne kadar antimadde lojistiği 2000'li yıllara göre kolaylaştırılmış olsa da antimadde yakıtı bugün (2298) bile yıldızlararası savaşın ve ticaretin en önemli unsurlarından biri olarak göze ça…",
+      "ozet": "2103 yılında Dünya'da geliştirilen, yüksek kütle enerji verimliliğiyle itki oluşturabilen, insanlığın uzayı keşfetmesini ve kolonize etmesini hızlandıran motorlardır. İnsanlığın Dünya yörüngesine çıkışını ve Sol sistemin…",
       "klasor": null,
-      "imza": "11bd52bb337a",
+      "imza": "6396d615fcd1",
       "ilk_yayin": "2026-10-08",
-      "son_degisim": "2026-11-28"
+      "son_degisim": "2026-12-14"
     },
     {
       "ad": "Daytona Rejimi",
