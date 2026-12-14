@@ -78,6 +78,13 @@
       "durum": "eklendi"
     },
     {
+      "baslik": "Sol",
+      "url": "wiki.html?madde=Sol",
+      "tur": "yildiz",
+      "tarih": "2026-12-14",
+      "durum": "eklendi"
+    },
+    {
       "baslik": "Antimadde Motoru",
       "url": "wiki.html?madde=Antimadde_Motoru",
       "tur": "teknoloji",
@@ -130,13 +137,6 @@
       "baslik": "Gaida",
       "url": "wiki.html?madde=Gaida",
       "tur": "gezegen",
-      "tarih": "2026-12-13",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Venno",
-      "url": "wiki.html?madde=Venno",
-      "tur": "uydu",
       "tarih": "2026-12-13",
       "durum": "guncellendi"
     }
@@ -889,6 +889,50 @@
       "son_degisim": "2026-12-13"
     },
     {
+      "ad": "Sol",
+      "slug": "Sol",
+      "kategori": "Gok_Cisimleri/Yildizlar",
+      "dosya": "wiki/Gok_Cisimleri/Yildizlar/Sol.md",
+      "tur": "yildiz",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "tayf": "G2V",
+        "yildiz_turu": "sarı cüce",
+        "sicaklik": "5772",
+        "kutle": "1",
+        "cap": "1",
+        "parlaklik": "1",
+        "mutlak_kadir": "4.83",
+        "yas": "4.6",
+        "etkinlik": "orta",
+        "degisken": null,
+        "yasanabilir_bolge": "0.95 - 1.37",
+        "yasam_barindiran": [
+          "[[Dünya]]"
+        ],
+        "gezegen_sayisi": "8",
+        "kusak": "var",
+        "ilk_insan_ulasimi": null,
+        "kolonilesme": null,
+        "nufus": null,
+        "ekonomi": null,
+        "baglilik": "[[Merkez Cumhuriyeti]]"
+      },
+      "baglantilar": [
+        "Dünya",
+        "Antimadde Motoru",
+        "Vermis Geçitleri",
+        "Yerel Grup",
+        "Merkez Cumhuriyeti"
+      ],
+      "ozet": "Sol (eski ismiyle Güneş) insanlığın doğduğu gezegen olan Dünya'nın bulunduğu yıldız sisteminin merkezinde bulunan G tipi bir anakol yıldızdır. İnsan ırkı Antimadde Motoru ve Vermis Geçitleri sayesinde Yerel Grup'u keşfet…",
+      "klasor": null,
+      "imza": "81d0a0a54b53",
+      "ilk_yayin": "2026-12-14",
+      "son_degisim": "2026-12-14"
+    },
+    {
       "ad": "Tau Ceti",
       "slug": "Tau_Ceti",
       "kategori": "Gok_Cisimleri/Yildizlar",
@@ -1146,6 +1190,7 @@
     "wiki/Gok_Cisimleri/Gezegenler/Venüs.md",
     "wiki/Gok_Cisimleri/Yildizlar/Eminence.md",
     "wiki/Gok_Cisimleri/Yildizlar/Henya.md",
+    "wiki/Gok_Cisimleri/Yildizlar/Sol.md",
     "wiki/Gok_Cisimleri/Yildizlar/Tau_Ceti.md",
     "wiki/Sehirler/Gaida_Şehri.md",
     "wiki/Sehirler/Locket_Şehri.md",
