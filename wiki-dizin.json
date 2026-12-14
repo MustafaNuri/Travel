@@ -206,7 +206,9 @@
       "dosya": "wiki/Diger/Bilinen_Galaksi.md",
       "tur": null,
       "ilk_bolum": null,
-      "aliases": "Yerel Grup",
+      "aliases": [
+        "Yerel Grup"
+      ],
       "ozellikler": {},
       "baglantilar": [
         "Sol",
@@ -214,7 +216,7 @@
       ],
       "ozet": "Bilinen Galaksi, insanlığın doğduğu Sol gezegeninin çevresinde bulunan keşfedilmiş yıldızların toplamına verilen genel isimdir. Dünya'daki araştırmacıların Sol'ün yakın çevresindeki yıldızlar için kullandığı Yerel Grup i…",
       "klasor": null,
-      "imza": "0d869f3787d2",
+      "imza": "a9aaa31879c5",
       "ilk_yayin": "2026-12-14",
       "son_degisim": "2026-12-14"
     },
