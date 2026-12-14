@@ -71,6 +71,13 @@
   ],
   "son_eklenenler": [
     {
+      "baslik": "Bilinen Galaksi",
+      "url": "wiki.html?madde=Bilinen_Galaksi",
+      "tur": null,
+      "tarih": "2026-12-14",
+      "durum": "eklendi"
+    },
+    {
       "baslik": "Vermis Geçitleri",
       "url": "wiki.html?madde=Vermis_Geçitleri",
       "tur": "teknoloji",
@@ -132,13 +139,6 @@
       "tur": "gezegen",
       "tarih": "2026-12-13",
       "durum": "guncellendi"
-    },
-    {
-      "baslik": "Gaida",
-      "url": "wiki.html?madde=Gaida",
-      "tur": "gezegen",
-      "tarih": "2026-12-13",
-      "durum": "guncellendi"
     }
   ],
   "maddeler": [
@@ -197,6 +197,25 @@
       "klasor": null,
       "imza": "6396d615fcd1",
       "ilk_yayin": "2026-10-08",
+      "son_degisim": "2026-12-14"
+    },
+    {
+      "ad": "Bilinen Galaksi",
+      "slug": "Bilinen_Galaksi",
+      "kategori": "Diger",
+      "dosya": "wiki/Diger/Bilinen_Galaksi.md",
+      "tur": null,
+      "ilk_bolum": null,
+      "aliases": "Yerel Grup",
+      "ozellikler": {},
+      "baglantilar": [
+        "Sol",
+        "Dünya"
+      ],
+      "ozet": "Bilinen Galaksi, insanlığın doğduğu Sol gezegeninin çevresinde bulunan keşfedilmiş yıldızların toplamına verilen genel isimdir. Dünya'daki araştırmacıların Sol'ün yakın çevresindeki yıldızlar için kullandığı Yerel Grup i…",
+      "klasor": null,
+      "imza": "0d869f3787d2",
+      "ilk_yayin": "2026-12-14",
       "son_degisim": "2026-12-14"
     },
     {
@@ -923,12 +942,12 @@
         "Dünya",
         "Antimadde Motoru",
         "Vermis Geçitleri",
-        "Yerel Grup",
+        "Bilinen Galaksi",
         "Merkez Cumhuriyeti"
       ],
       "ozet": "Sol (eski ismiyle Güneş) insanlığın doğduğu gezegen olan Dünya'nın bulunduğu yıldız sisteminin merkezinde bulunan G tipi bir anakol yıldızdır. İnsan ırkı Antimadde Motoru ve Vermis Geçitleri sayesinde Yerel Grup'u keşfet…",
       "klasor": null,
-      "imza": "81d0a0a54b53",
+      "imza": "c8785940208b",
       "ilk_yayin": "2026-12-14",
       "son_degisim": "2026-12-14"
     },
@@ -1160,6 +1179,7 @@
     "tarihce/Anahtar_Çatışması_(Tarihçe).md",
     "tarihce/Yolculuk_Başladığında_Galaksinin_durumu.md",
     "tarihce/İkilerin_Anlaşması_(Tarihçe).md",
+    "wiki/Diger/Bilinen_Galaksi.md",
     "wiki/Fraksiyonlar/Daytona_Rejimi.md",
     "wiki/Fraksiyonlar/Dış_Yerleşimler.md",
     "wiki/Fraksiyonlar/Merkez_Cumhuriyeti.md",

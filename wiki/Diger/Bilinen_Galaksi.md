@@ -1,0 +1,1 @@
+Bilinen Galaksi, insanlığın doğduğu [[Sol]] gezegeninin çevresinde bulunan keşfedilmiş yıldızların toplamına verilen genel isimdir. [[Dünya]]'daki araştırmacıların Sol'ün yakın çevresindeki yıldızlar için kullandığı Yerel Grup ismi de Bilinen Galaksi yerine bazen kullanılmaktadır.
