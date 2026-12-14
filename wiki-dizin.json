@@ -71,6 +71,13 @@
   ],
   "son_eklenenler": [
     {
+      "baslik": "Vermis Geçitleri",
+      "url": "wiki.html?madde=Vermis_Geçitleri",
+      "tur": "teknoloji",
+      "tarih": "2026-12-14",
+      "durum": "eklendi"
+    },
+    {
       "baslik": "Antimadde Motoru",
       "url": "wiki.html?madde=Antimadde_Motoru",
       "tur": "teknoloji",
@@ -130,13 +137,6 @@
       "baslik": "Venno",
       "url": "wiki.html?madde=Venno",
       "tur": "uydu",
-      "tarih": "2026-12-13",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Henya - II",
-      "url": "wiki.html?madde=Henya_-_II",
-      "tur": "gezegen",
       "tarih": "2026-12-13",
       "durum": "guncellendi"
     }
@@ -1061,6 +1061,29 @@
       "son_degisim": "2026-12-13"
     },
     {
+      "ad": "Vermis Geçitleri",
+      "slug": "Vermis_Geçitleri",
+      "kategori": "Teknoloji",
+      "dosya": "wiki/Teknoloji/Vermis_Geçitleri.md",
+      "tur": "teknoloji",
+      "ilk_bolum": null,
+      "aliases": [
+        "[Vermis Kapısı]"
+      ],
+      "ozellikler": {},
+      "baglantilar": [
+        "Satürn",
+        "Titan",
+        "Dünya",
+        "Alfa Centauri"
+      ],
+      "ozet": "Vermis Geçitleri, uzay-zamanın bükülerek kısa süreli solucan deliklerinin açılmasıyla oluşturulan ve yıldızlararası seyahati milyonlarca kat kısaltan bir ulaşım yöntemidir. 2127 yılında yapılan ilk testler ile Satürn gez…",
+      "klasor": null,
+      "imza": "e863f5179655",
+      "ilk_yayin": "2026-12-14",
+      "son_degisim": "2026-12-14"
+    },
+    {
       "ad": "Yıldız Ateşeliği",
       "slug": "Yıldız_Ateşeliği",
       "kategori": "Fraksiyonlar",
@@ -1128,6 +1151,7 @@
     "wiki/Sehirler/Locket_Şehri.md",
     "wiki/Sehirler/Pardis_Şehri.md",
     "wiki/Teknoloji/Antimadde_Motoru.md",
-    "wiki/Teknoloji/Destek_Ayakkabısı.md"
+    "wiki/Teknoloji/Destek_Ayakkabısı.md",
+    "wiki/Teknoloji/Vermis_Geçitleri.md"
   ]
 }
