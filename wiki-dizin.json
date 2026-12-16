@@ -35,15 +35,6 @@
       "imza": "8519dbfda435",
       "ilk_yayin": "2026-11-28",
       "son_degisim": "2026-12-13"
-    },
-    {
-      "no": 5,
-      "ad": "Kuşatma",
-      "pov": "Kenta",
-      "dosya": "roman/(5) Kuşatma (Kenta).md",
-      "imza": "6ab786cbc4bc",
-      "ilk_yayin": "2026-12-16",
-      "son_degisim": "2026-12-16"
     }
   ],
   "tarihce": [
@@ -79,13 +70,6 @@
     }
   ],
   "son_eklenenler": [
-    {
-      "baslik": "Kısım 5: Kuşatma",
-      "url": "roman.html#bolum-5",
-      "tur": "bolum",
-      "tarih": "2026-12-16",
-      "durum": "eklendi"
-    },
     {
       "baslik": "Bilinen Galaksi",
       "url": "wiki.html?madde=Bilinen_Galaksi",
@@ -146,6 +130,13 @@
       "baslik": "Venno",
       "url": "wiki.html?madde=Venno",
       "tur": "uydu",
+      "tarih": "2026-12-16",
+      "durum": "guncellendi"
+    },
+    {
+      "baslik": "Henya - II",
+      "url": "wiki.html?madde=Henya_-_II",
+      "tur": "gezegen",
       "tarih": "2026-12-16",
       "durum": "guncellendi"
     }
@@ -1194,7 +1185,6 @@
     "roman/(2) Aforoz (Kina).md",
     "roman/(3) Teklif ve Fırsat (Heng).md",
     "roman/(4) Gerçekler (Tolya).md",
-    "roman/(5) Kuşatma (Kenta).md",
     "tarihce/Anahtar_Çatışması_(Tarihçe).md",
     "tarihce/Yolculuk_Başladığında_Galaksinin_durumu.md",
     "tarihce/İkilerin_Anlaşması_(Tarihçe).md",
