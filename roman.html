@@ -13,6 +13,7 @@
             font-size: clamp(26px, 4.4vw, 50px); letter-spacing: 0.04em; line-height: 1.2;
             text-shadow: 0 0 22px rgba(77, 166, 255, 0.45);
         }
+        .roman-detay .yukleniyor { color: #888; font-style: italic; margin: 0; }
         .roman-kapak::after {
             content: ""; display: block; width: 160px; height: 1px; margin: 24px auto 0;
             background: linear-gradient(90deg, transparent, rgba(77, 166, 255, 0.85), transparent);
@@ -67,36 +68,90 @@
             }
         }
 
+        // Bölüm metinleri ilk açıldıklarında indirilir; açılışta sadece başlıklar gelir.
+        const linklerHazir = WikiLink.yukle();     // hangi maddelerin yazıldığını öğren (arka planda)
+        const metinIstekleri = new Map();          // dosya -> indirme sözü (her bölüm bir kez indirilir)
+
+        function metniIndir(dosya) {
+            if (!metinIstekleri.has(dosya)) {
+                metinIstekleri.set(dosya, fetch(encodeURI(dosya))
+                    .then(y => y.ok ? y.text() : null)
+                    .catch(() => null));
+            }
+            return metinIstekleri.get(dosya);
+        }
+
+        const doldurmaIstekleri = new Map();     // detay -> doldurma sözü
+
+        function bolumuDoldur(detay) {
+            if (!doldurmaIstekleri.has(detay)) {
+                doldurmaIstekleri.set(detay, doldur(detay).finally(() => {
+                    if (detay.dataset.durum !== "hazir") doldurmaIstekleri.delete(detay);   // hata olduysa sonra yeniden dener
+                }));
+            }
+            return doldurmaIstekleri.get(detay);
+        }
+
+        async function doldur(detay) {
+            detay.dataset.durum = "yukleniyor";
+            const kutu = detay.querySelector('.roman-detay');
+            const [metin] = await Promise.all([metniIndir(detay.dataset.dosya), linklerHazir]);
+            if (metin === null) {
+                kutu.innerHTML = `<p>Bu bölüm yüklenemedi. Sayfayı yenilemeyi deneyin.</p>`;
+                delete detay.dataset.durum;
+                metinIstekleri.delete(detay.dataset.dosya);   // bir dahaki açılışta yeniden indirir
+                return;
+            }
+            const temiz = metin.replace(/^\ufeff?---\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n/, "");   // olası üst bilgiyi gizle
+            // Obsidian linkleri: yazılmış maddeye link, yazılmamışa noktalı altı çizili yazı (wiki-link.js)
+            kutu.innerHTML = marked.parse(WikiLink.cevir(temiz), { breaks: true });
+            detay.dataset.durum = "hazir";
+        }
+
         async function sayfalariYukle() {
             const menu = document.getElementById('roman-menu');
             const icerik = document.getElementById('md-icerik');
-            await WikiLink.yukle();   // hangi maddelerin yazıldığını öğren
             const bolumler = await bolumleriGetir();
 
-            for (const bolum of bolumler) {
-                menu.innerHTML += `<li><a href="#${bolum.id}" id="link-${bolum.id}">${bolum.isim}</a></li>`;
-                
-                try {
-                    let yanit = await fetch(encodeURI(bolum.dosya));
-                    let metin = yanit.ok ? await yanit.text() : `<p>Bu bölüm henüz yazılmadı.</p>`;
-                    metin = metin.replace(/^\ufeff?---\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n/, "");   // olası üst bilgiyi gizle
-                    
-                    // Obsidian linkleri: yazılmış maddeye link, yazılmamışa noktalı altı çizili yazı (wiki-link.js)
-                    metin = WikiLink.cevir(metin);
+            // Menü ve başlıklar tek seferde eklenir
+            menu.innerHTML = bolumler.map(b =>
+                `<li><a href="#${b.id}" id="link-${b.id}">${b.isim}</a></li>`).join("");
+            icerik.insertAdjacentHTML("beforeend", bolumler.map(b => `
+                <details id="${b.id}" class="roman-bolumu" data-dosya="${b.dosya}">
+                    <summary>
+                        <span class="baslik-kisim">${b.isim}</span>
+                        <span class="pov-isim">${b.pov}</span>
+                    </summary>
+                    <div class="roman-detay"><p class="yukleniyor">Yükleniyor…</p></div>
+                </details>`).join(""));
 
-                    const htmlIcerik = marked.parse(metin, {breaks: true});
-                    icerik.innerHTML += `
-                        <details id="${bolum.id}" class="roman-bolumu">
-                            <summary>
-                                <span class="baslik-kisim">${bolum.isim}</span> 
-                                <span class="pov-isim">${bolum.pov}</span>
-                            </summary>
-                            <div class="roman-detay">${htmlIcerik}</div>
-                        </details>`;
-                } catch (hata) {
-                    console.error("Yükleme hatası:", hata);
+            const detaylar = [...icerik.querySelectorAll('.roman-bolumu')];
+            detaylar.forEach((detay, i) => {
+                detay.addEventListener('toggle', () => {
+                    if (!detay.open) return;
+                    bolumuDoldur(detay);
+                    // okur bir sonraki bölüme geçerken beklemesin: metnini şimdiden indir
+                    if (detaylar[i + 1]) metniIndir(detaylar[i + 1].dataset.dosya);
+                });
+            });
+
+            // Yan menüden ya da #bolum-N linkiyle gelince o bölümü aç
+            function hasheGit() {
+                const hedef = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+                if (hedef && hedef.classList.contains('roman-bolumu')) {
+                    hedef.open = true;
+                    hedef.scrollIntoView({ block: "start" });
+                    // metin gelince sayfa uzar; bölümün başına bir kez daha hizala
+                    bolumuDoldur(hedef).then(() => hedef.scrollIntoView({ block: "start" }));
                 }
             }
+            window.addEventListener('hashchange', hasheGit);
+            menu.addEventListener('click', (e) => {
+                const a = e.target.closest('a');
+                if (a && a.getAttribute('href') === location.hash) hasheGit();   // aynı linke tekrar tıklama
+            });
+            hasheGit();
+
             scrollTakip();
         }
 
@@ -121,7 +176,7 @@
             okumaBolumleri.forEach(bolum => gozlemleyici.observe(bolum));
         }
 
-        window.onload = sayfalariYukle;
+        document.addEventListener("DOMContentLoaded", sayfalariYukle);
     </script>
     <script data-goatcounter="https://kirlangiccirak.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

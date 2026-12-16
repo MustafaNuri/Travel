@@ -5,7 +5,7 @@
       "ad": "Başlangıç",
       "pov": "Tolya",
       "dosya": "roman/(1) Başlangıç (Tolya).md",
-      "imza": "d4b5b027e9de",
+      "imza": "42f030b5dc8c",
       "ilk_yayin": "2026-08-21",
       "son_degisim": "2026-12-16"
     },
@@ -35,6 +35,15 @@
       "imza": "8519dbfda435",
       "ilk_yayin": "2026-11-28",
       "son_degisim": "2026-12-13"
+    },
+    {
+      "no": 5,
+      "ad": "Kuşatma",
+      "pov": "Kenta",
+      "dosya": "roman/(5) Kuşatma (Kenta).md",
+      "imza": "9d133651be87",
+      "ilk_yayin": "2026-12-16",
+      "son_degisim": "2026-12-16"
     }
   ],
   "tarihce": [
@@ -71,6 +80,20 @@
   ],
   "son_eklenenler": [
     {
+      "baslik": "Kısım 5: Kuşatma",
+      "url": "roman.html#bolum-5",
+      "tur": "bolum",
+      "tarih": "2026-12-16",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Bilinen Galaksi",
+      "url": "wiki.html?madde=Bilinen_Galaksi",
+      "tur": null,
+      "tarih": "2026-12-16",
+      "durum": "guncellendi"
+    },
+    {
       "baslik": "Merkez Cumhuriyeti",
       "url": "wiki.html?madde=Merkez_Cumhuriyeti",
       "tur": "devlet",
@@ -80,6 +103,13 @@
     {
       "baslik": "Pulsar Koloni Devleti",
       "url": "wiki.html?madde=Pulsar_Koloni_Devleti",
+      "tur": "devlet",
+      "tarih": "2026-12-16",
+      "durum": "guncellendi"
+    },
+    {
+      "baslik": "Yıldız Ateşeliği",
+      "url": "wiki.html?madde=Yıldız_Ateşeliği",
       "tur": "devlet",
       "tarih": "2026-12-16",
       "durum": "guncellendi"
@@ -116,27 +146,6 @@
       "baslik": "Venno",
       "url": "wiki.html?madde=Venno",
       "tur": "uydu",
-      "tarih": "2026-12-16",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Henya - II",
-      "url": "wiki.html?madde=Henya_-_II",
-      "tur": "gezegen",
-      "tarih": "2026-12-16",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Henya - III",
-      "url": "wiki.html?madde=Henya_-_III",
-      "tur": "gezegen",
-      "tarih": "2026-12-16",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Locket",
-      "url": "wiki.html?madde=Locket",
-      "tur": "gezegen",
       "tarih": "2026-12-16",
       "durum": "guncellendi"
     }
@@ -207,7 +216,8 @@
       "tur": null,
       "ilk_bolum": null,
       "aliases": [
-        "Yerel Grup"
+        "Yerel Grup",
+        "Koloni Uzayı"
       ],
       "ozellikler": {},
       "baglantilar": [
@@ -216,9 +226,9 @@
       ],
       "ozet": "Bilinen Galaksi, insanlığın doğduğu Sol gezegeninin çevresinde bulunan keşfedilmiş yıldızların toplamına verilen genel isimdir. Dünya'daki araştırmacıların Sol'ün yakın çevresindeki yıldızlar için kullandığı Yerel Grup i…",
       "klasor": null,
-      "imza": "a9aaa31879c5",
+      "imza": "592c4ab6a661",
       "ilk_yayin": "2026-12-14",
-      "son_degisim": "2026-12-14"
+      "son_degisim": "2026-12-16"
     },
     {
       "ad": "Daytona Rejimi",
@@ -1157,20 +1167,26 @@
       "ilk_bolum": null,
       "aliases": [],
       "ozellikler": {
-        "baskent": null,
-        "kurulus": null,
+        "baskent": [
+          [
+            "Gaida Şehri"
+          ]
+        ],
+        "kurulus": 2222,
         "kurucu": null,
-        "yonetim": null,
-        "lider": null,
-        "nufus": null,
+        "yonetim": "Oligarşi",
+        "lider": "Sözcü Vera Dumas",
+        "nufus": "3 milyon 100 bin",
         "ekonomi": null
       },
-      "baglantilar": [],
+      "baglantilar": [
+        "\"Gaida Şehri\""
+      ],
       "ozet": "",
       "klasor": "Yıldız Ateşeliği",
-      "imza": "8ba8daea8363",
+      "imza": "7defb4a2cb36",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-10-09"
+      "son_degisim": "2026-12-16"
     }
   ],
   "yonetilen_dosyalar": [
@@ -1178,6 +1194,7 @@
     "roman/(2) Aforoz (Kina).md",
     "roman/(3) Teklif ve Fırsat (Heng).md",
     "roman/(4) Gerçekler (Tolya).md",
+    "roman/(5) Kuşatma (Kenta).md",
     "tarihce/Anahtar_Çatışması_(Tarihçe).md",
     "tarihce/Yolculuk_Başladığında_Galaksinin_durumu.md",
     "tarihce/İkilerin_Anlaşması_(Tarihçe).md",
