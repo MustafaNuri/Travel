@@ -17,10 +17,26 @@ const ETIKET = {                  // frontmatter anahtarı -> bilgi kutusu etike
     tayf: "Tayf tipi", yildiz_turu: "Yıldız türü", sicaklik: "Yüzey sıcaklığı", kutle: "Kütle", cap: "Çap",
     parlaklik: "Parlaklık", mutlak_kadir: "Mutlak kadir", etkinlik: "Etkinlik", degisken: "Değişken yıldız",
     yasanabilir_bolge: "Yaşanabilir bölge", gezegen_sayisi: "Toplam gezegen", kusak: "Asteroit kuşağı",
-    ilk_insan_ulasimi: "İlk insan ulaşımı", kolonilesme: "Kolonileşme"
+    ilk_insan_ulasimi: "İlk insan ulaşımı", kolonilesme: "Kolonileşme",
+    // gezegen / uydu alanları
+    yorunge_uzakligi: "Yörünge uzaklığı", yil_suresi: "Yıl süresi", gun_suresi: "Gün süresi", gun: "Gün süresi",
+    gelgit_kilidi: "Gelgit kilidi", ortalama_sicaklik: "Ortalama sıcaklık", sicaklik_araligi: "Sıcaklık aralığı",
+    isinim: "Işınım (Dünya = 1)", basinc: "Yüzey basıncı", su: "Su",
+    yasanabilirlik: "Yaşanabilirlik", yerli_yasam: "Yerli yaşam", terraform: "Terraform"
 };
 // Yıldız notlarındaki sayısal alanların birimi (yalnızca yıldız kutusunda; "yas" karakterlerde yıl demek)
 const YILDIZ_BIRIM = { sicaklik: "K", kutle: "M☉", cap: "R☉", parlaklik: "L☉", yas: "milyar yıl", yasanabilir_bolge: "AB" };
+// Gezegen/uydu notlarındaki sayısal alanların birimi. Değere birim yazılmışsa ("5,2 yıl") o kullanılır.
+const GOK_BIRIM = {
+    yercekimi: "g", gravity: "g", yorunge_uzakligi: "AB", yil_suresi: "gün", gun_suresi: "saat", gun: "saat",
+    ortalama_sicaklik: "K", sicaklik_araligi: "K", isinim: "", basinc: "atm"
+};
+// Gezegen/uydu bilgi kutusunun bölümleri (burada olmayan alanlar "Genel"de kalır)
+const GOK_BOLUMLER = [
+    ["Yörünge ve gün", ["yorunge_uzakligi", "yil_suresi", "gun_suresi", "gun", "gelgit_kilidi"]],
+    ["Fiziksel koşullar", ["yercekimi", "gravity", "ortalama_sicaklik", "sicaklik_araligi", "isinim", "atmosfer", "basinc", "su", "iklim"]],
+    ["Yaşanabilirlik", ["yasanabilirlik", "yerli_yasam", "terraform"]]
+];
 const DEVLET_ALAN_SIRASI = ["baskent", "kurulus", "kurucu", "yonetim", "lider", "nufus", "ekonomi"];
 const GIZLI_ALAN = new Set(["evren_adi", "tags", "cssclasses", "resim", "alt_baslik", "renk", "boyut"]);
 const TUR_AD = {
@@ -794,12 +810,49 @@ function gokCismiKutusu(m, s) {
         if (ebeveyn) { satir.push(["Gezegeni", linkHtml(ebeveyn, ebeveyn)]); delete oz.gezegen; }
     }
     delete oz.sistem;
-    satir.push(...ekAlanlar(oz));
+    // uyduda uzaklık gezegene göre km, "yıl" da gezegen çevresindeki tur
+    const birim = m.tur === "uydu" ? { ...GOK_BIRIM, yorunge_uzakligi: "km" } : GOK_BIRIM;
+    const bicimli = alanlariBicimle(oz, birim);
+    const tabanAd = (k) => k.replace(/\s*@\s*\d+$/, "");
+    const bolumlu = new Set(GOK_BOLUMLER.flatMap(([, a]) => a));
+    satir.push(...ekAlanlar(bicimli, [...bolumlu]));
+    const ekBolumler = GOK_BOLUMLER.map(([baslik, alanlar]) => {
+        const alt = Object.fromEntries(Object.entries(bicimli).filter(([k]) => alanlar.includes(tabanAd(k))));
+        const r = ekAlanlar(alt);
+        if (m.tur === "uydu") r.forEach(x => { if (x[0] === "Yıl süresi") x[0] = "Yörünge süresi"; });
+        return bolum(baslik, satirlar(r));
+    }).join("");
     return `<aside class="ib" style="--yildiz:${esc(renk)}">
         <div class="ib-bas"><div class="ib-kure mat"></div><h3>${esc(m.ad)}</h3><p>${esc(TUR_AD[m.tur] || "")} · ${esc(s.isim)} sistemi</p></div>
         ${bolum("Genel", satirlar(satir))}
+        ${ekBolumler}
         ${sistemBolumu(s, m.ad)}
     </aside>`;
+}
+
+/** Sayısal alanları okura göre biçimlendirir: 0.82 -> "0,82 g", 234 -> "234 K (−39 °C)", "0.82 g" -> "0,82 g", true -> "Evet".
+ *  birim: alan -> varsayılan birim. Değerde birim yazılıysa ("5,2 yıl") o korunur. */
+function alanlariBicimle(oz, birim) {
+    const sayi = (x) => Number(String(x).replace(",", ".")).toLocaleString("tr-TR", { maximumFractionDigits: 4 });
+    const kalip = /^\s*(-?\d+(?:[.,]\d+)?)(?:\s*[-–]\s*(-?\d+(?:[.,]\d+)?))?\s*([^\d\s@-].*)?$/;
+    const sonuc = {};
+    for (const [k, v] of Object.entries(oz)) {
+        const taban = k.replace(/\s*@\s*\d+$/, "");
+        let d = v;
+        const e = (typeof v === "number" || typeof v === "string") ? String(v).match(kalip) : null;
+        if (typeof v === "boolean") d = v ? "Evet" : "Hayır";
+        else if (taban in birim && e) {
+            const [, a, b, yazili] = e;
+            const u = (yazili || birim[taban] || "").trim();
+            d = sayi(a) + (b !== undefined ? " – " + sayi(b) : "") + (u ? " " + u : "");
+            if (u === "K") {   // Kelvin'in yanına Celsius
+                const c = (x) => Math.round(Number(String(x).replace(",", ".")) - 273.15).toLocaleString("tr-TR").replace("-", "−");
+                d += ` (${c(a)}${b !== undefined ? " – " + c(b) : ""} °C)`;
+            }
+        }
+        sonuc[k] = d;
+    }
+    return sonuc;
 }
 
 /** Yıldız alanlarını okura göre biçimlendirir: 0.78 -> "0,78 M☉", "0.45 - 0.75" -> "0,45 - 0,75 AB", true -> "Evet" */

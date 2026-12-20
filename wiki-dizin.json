@@ -80,73 +80,73 @@
   ],
   "son_eklenenler": [
     {
-      "baslik": "Kısım 5: Kuşatma",
-      "url": "roman.html#bolum-5",
-      "tur": "bolum",
-      "tarih": "2026-12-16",
+      "baslik": "Proxima - I",
+      "url": "wiki.html?madde=Proxima_-_I",
+      "tur": "gezegen",
+      "tarih": "2026-12-20",
       "durum": "eklendi"
-    },
-    {
-      "baslik": "Bilinen Galaksi",
-      "url": "wiki.html?madde=Bilinen_Galaksi",
-      "tur": null,
-      "tarih": "2026-12-16",
-      "durum": "guncellendi"
     },
     {
       "baslik": "Merkez Cumhuriyeti",
       "url": "wiki.html?madde=Merkez_Cumhuriyeti",
       "tur": "devlet",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     },
     {
       "baslik": "Pulsar Koloni Devleti",
       "url": "wiki.html?madde=Pulsar_Koloni_Devleti",
       "tur": "devlet",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     },
     {
       "baslik": "Yıldız Ateşeliği",
       "url": "wiki.html?madde=Yıldız_Ateşeliği",
       "tur": "devlet",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     },
     {
       "baslik": "Alice - I",
       "url": "wiki.html?madde=Alice_-_I",
       "tur": "gezegen",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     },
     {
       "baslik": "Dover",
       "url": "wiki.html?madde=Dover",
       "tur": "uydu",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     },
     {
       "baslik": "Earendil",
       "url": "wiki.html?madde=Earendil",
       "tur": "gezegen",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     },
     {
       "baslik": "Gaida",
       "url": "wiki.html?madde=Gaida",
       "tur": "gezegen",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     },
     {
       "baslik": "Venno",
       "url": "wiki.html?madde=Venno",
       "tur": "uydu",
-      "tarih": "2026-12-16",
+      "tarih": "2026-12-20",
+      "durum": "guncellendi"
+    },
+    {
+      "baslik": "Henya - II",
+      "url": "wiki.html?madde=Henya_-_II",
+      "tur": "gezegen",
+      "tarih": "2026-12-20",
       "durum": "guncellendi"
     }
   ],
@@ -161,7 +161,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Alice]]",
-        "sira": 1,
+        "sira": "1",
         "renk": "#8dfb7e",
         "sinif": "gaz devi",
         "halka": "#8dfb7e"
@@ -171,9 +171,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "efbfc1eb5d36",
+      "imza": "d2246570599d",
       "ilk_yayin": "2026-10-13",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Antimadde Motoru",
@@ -305,7 +305,7 @@
       "ozellikler": {
         "sistem": "[[Tau Ceti]]",
         "gezegen": "[[Tau Ceti - IV]]",
-        "sira": 4,
+        "sira": "4",
         "renk": "#734300",
         "sinif": "kayalık",
         "halka": null
@@ -316,9 +316,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "c4a7e7994b31",
+      "imza": "af9fbce0385b",
       "ilk_yayin": "2026-12-10",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Dünya",
@@ -330,7 +330,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 3,
+        "sira": "3",
         "renk": "#0ca7fa",
         "sinif": "kayalık",
         "halka": null,
@@ -341,9 +341,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "88f9081043b8",
+      "imza": "0a6c235e529f",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Earendil",
@@ -355,7 +355,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Kito]]",
-        "sira": 5,
+        "sira": "5",
         "sinif": "kayalık",
         "halka": null,
         "renk": "#9c5800",
@@ -366,9 +366,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "d0ff62a8f91e",
+      "imza": "724571f55e2b",
       "ilk_yayin": "2026-11-28",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Eminence",
@@ -451,7 +451,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Eminence]]",
-        "sira": 2,
+        "sira": "2",
         "renk": "#fffeeb",
         "sinif": "süper dünya",
         "halka": null,
@@ -463,9 +463,9 @@
       ],
       "ozet": "Yüzeyindeki toprakta yoğunlukla Kalsiyum Karbonat (CaCO3) bulunduğundan, bembeyaz görüntüsünü yer yer beliren yeşil ormanlar ve ufak az sayıda açık mavi okyanusları kaplayan Gaida, YYK kataloğuna göre Az yoğunlukta yaşam…",
       "klasor": "Eminence",
-      "imza": "50e44bd928e0",
+      "imza": "2d8cd53bfa8d",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Gaida Şehri",
@@ -481,7 +481,7 @@
         "nufus": "1300000",
         "baglilik": "[[Yıldız Ateşeliği]]",
         "baglilik@5": "[[Daytona Rejimi]]",
-        "kurulus": 2179,
+        "kurulus": "2179",
         "kurucu": null,
         "yonetim": "Oligarşi",
         "lider": null,
@@ -496,9 +496,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "1188c3cab043",
+      "imza": "d9fd7410deaa",
       "ilk_yayin": "2026-12-10",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Henya",
@@ -526,7 +526,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Henya]]",
-        "sira": 2,
+        "sira": "2",
         "renk": "#f3bf30",
         "sinif": "kayalık",
         "halka": null
@@ -536,9 +536,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "febcbf30e5b2",
+      "imza": "1626c9b3abb1",
       "ilk_yayin": "2026-10-13",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Henya - III",
@@ -550,7 +550,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Henya]]",
-        "sira": 3,
+        "sira": "3",
         "renk": "#82aff7",
         "sinif": "süper dünya",
         "halka": null
@@ -560,9 +560,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "beda483313de",
+      "imza": "e57d569a57f4",
       "ilk_yayin": "2026-10-13",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Jüpiter",
@@ -576,16 +576,16 @@
         "sinif": "gaz devi",
         "halka": null,
         "sistem": "[[Sol]]",
-        "sira": 5
+        "sira": "5"
       },
       "baglantilar": [
         "Sol"
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "fb29f6a157da",
+      "imza": "08a3d16fdd77",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Locket",
@@ -597,7 +597,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Andia]]",
-        "sira": 3,
+        "sira": "3",
         "renk": "#47ab11",
         "sinif": "kayalık",
         "halka": null
@@ -607,9 +607,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "e2e673914528",
+      "imza": "d4653c28eee2",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Locket Şehri",
@@ -624,7 +624,7 @@
         "sistem": "[[Andia]]",
         "baglilik": "[[Pulsar Koloni Devleti]]",
         "nufus": "5000000",
-        "kurulus": 2180,
+        "kurulus": "2180",
         "kurucu": "[[Arya Tomokazu]]",
         "yonetim": null,
         "lider": null,
@@ -639,9 +639,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "a5823b2e1d83",
+      "imza": "c79255ce6208",
       "ilk_yayin": "2026-12-10",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Luna",
@@ -654,7 +654,7 @@
       "ozellikler": {
         "sistem": "[[Sol]]",
         "gezegen": "[[Dünya]]",
-        "sira": 1,
+        "sira": "1",
         "renk": null,
         "sinif": "kayalık",
         "halka": null
@@ -665,9 +665,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "af68227053a7",
+      "imza": "c17155c2bc3e",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Lyood",
@@ -679,7 +679,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Epsilon Eridani]]",
-        "sira": 2,
+        "sira": "2",
         "renk": "#3169f8",
         "sinif": "kayalık",
         "halka": null
@@ -689,9 +689,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "b792f7f77fb9",
+      "imza": "7037bcaf4dfa",
       "ilk_yayin": "2026-12-10",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Mars",
@@ -703,7 +703,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 4,
+        "sira": "4",
         "renk": "#c46231",
         "sinif": "kayalık",
         "halka": null
@@ -713,9 +713,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "636e86fb8ea7",
+      "imza": "dc71835612fe",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Merkez Cumhuriyeti",
@@ -727,7 +727,7 @@
       "aliases": [],
       "ozellikler": {
         "baskent": "[[Pardis Şehri]]",
-        "kurulus": 2132,
+        "kurulus": "2132",
         "kurucu": null,
         "yonetim": "Cumhuriyet",
         "lider": "[[Johan Foster]]",
@@ -746,9 +746,9 @@
       ],
       "ozet": "Merkez Cumhuriyeti, insanlığın Dünya'dan ayrılmasıyla kolonize ettiği ilk dokuz yıldızdaki yerel yönetimlerin Pardis gezegeninde kurulan Pardis Şehri'inin yönetiminin etrafında toplanarak kurduğu devlettir. Kayıtlara ins…",
       "klasor": "Merkez Cumhuriyeti",
-      "imza": "43a2c5bd3dbe",
+      "imza": "14b48b295dc8",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Merkür",
@@ -760,7 +760,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 1,
+        "sira": "1",
         "renk": "#969696",
         "sinif": "kayalık",
         "halka": null
@@ -770,9 +770,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "308309d82262",
+      "imza": "a4addba209e7",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Neptün",
@@ -784,7 +784,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 8,
+        "sira": "8",
         "renk": "#0068de",
         "sinif": "buz devi",
         "halka": null
@@ -794,9 +794,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "0d5706eff075",
+      "imza": "2eefab5dd012",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Pardis",
@@ -808,7 +808,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Tau Ceti]]",
-        "sira": 3,
+        "sira": "3",
         "renk": "#00bf50",
         "sinif": "süper dünya",
         "halka": null
@@ -818,9 +818,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "c6352e814bee",
+      "imza": "265f5f02cc84",
       "ilk_yayin": "2026-12-10",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Pardis Şehri",
@@ -835,7 +835,7 @@
         "sistem": "[[Tau Ceti]]",
         "baglilik": "[[Merkez Cumhuriyeti]]",
         "nufus": "35000000",
-        "kurulus": 2109,
+        "kurulus": "2109",
         "kurucu": null,
         "yonetim": null,
         "lider": null,
@@ -849,9 +849,47 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "a605ce7b04ca",
+      "imza": "9fe90b728bd4",
       "ilk_yayin": "2026-12-10",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
+    },
+    {
+      "ad": "Proxima - I",
+      "slug": "Proxima_-_I",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Proxima_-_I.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Alfa Centauri]]",
+        "sira": "1",
+        "renk": "#b3a2a1",
+        "sinif": "kayalık",
+        "halka": null,
+        "yercekimi": "0.32",
+        "yorunge_uzakligi": "0,029",
+        "yil_suresi": "5.12",
+        "gun_suresi": "122",
+        "gelgit_kilidi": "evet",
+        "ortalama_sicaklik": "345",
+        "sicaklik_araligi": "120 - 432",
+        "isinim": null,
+        "atmosfer": "yok",
+        "basinc": null,
+        "su": "buz",
+        "yasanabilirlik": "Yaşanamaz",
+        "yerli_yasam": "yok",
+        "terraform": null
+      },
+      "baglantilar": [
+        "Alfa Centauri"
+      ],
+      "ozet": "",
+      "klasor": "Proxima Centauri",
+      "imza": "a0615a79ee2c",
+      "ilk_yayin": "2026-12-20",
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Pulsar Koloni Devleti",
@@ -863,7 +901,7 @@
       "aliases": [],
       "ozellikler": {
         "baskent": null,
-        "kurulus": 2208,
+        "kurulus": "2208",
         "kurucu": "[[Arya Tomokazu]]",
         "yonetim": null,
         "lider": null,
@@ -891,9 +929,9 @@
       ],
       "ozet": "Merkez Cumhuriyeti'nden sonra kurulan ilk büyük çaplı yıldızlararası devlet olan Pulsar Koloni Devleti, 2208 yılında Arya Tomokazu tarafından Andia, Kito ve Penton yıldızlarını barındıracak şekilde kurulmuştur. İlerleyen…",
       "klasor": "Pulsar Koloni Devleti",
-      "imza": "1cd5966a2000",
+      "imza": "f7a5cbffd5af",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Satürn",
@@ -905,7 +943,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 6,
+        "sira": "6",
         "renk": "#f7c923",
         "sinif": "gaz devi",
         "halka": "#f7d352"
@@ -915,9 +953,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "4d3185d31be7",
+      "imza": "7b0a9bb05d50",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Sol",
@@ -993,7 +1031,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Tau Ceti]]",
-        "sira": 4,
+        "sira": "4",
         "renk": "#c98000",
         "sinif": "gaz devi",
         "halka": null
@@ -1003,9 +1041,9 @@
       ],
       "ozet": "",
       "klasor": null,
-      "imza": "0aaffdee14ed",
+      "imza": "387024683603",
       "ilk_yayin": "2026-12-10",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Titan",
@@ -1018,7 +1056,7 @@
       "ozellikler": {
         "sistem": "[[Sol]]",
         "gezegen": "[[Satürn]]",
-        "sira": 1,
+        "sira": "1",
         "renk": "#ebc923",
         "sinif": "kayalık",
         "halka": null
@@ -1029,9 +1067,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "d85aa37475b2",
+      "imza": "1f705bc230c2",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Üç Yıldız Şehirleri",
@@ -1067,7 +1105,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 7,
+        "sira": "7",
         "renk": "#52c3f7",
         "sinif": "buz devi",
         "halka": "#52c3f7"
@@ -1077,9 +1115,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "68add7c01c33",
+      "imza": "df068a237630",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Venno",
@@ -1092,7 +1130,7 @@
       "ozellikler": {
         "sistem": "[[Eminence]]",
         "gezegen": "[[Eminence - IV]]",
-        "sira": 4,
+        "sira": "4",
         "renk": "#ced900",
         "sinif": "kayalık",
         "halka": null,
@@ -1107,9 +1145,9 @@
       ],
       "ozet": "Eminence yıldızının 4. gaz devi gezegeninin bir uydusu olan Venno, Yıldız Ateşeliği sınırları içerisinde bulunmaktadır. Uydu üzerinde çeşitli irili ufaklı yerleşimler olsa da asıl ününü barındırdığı Venno Üniversitesi'ne…",
       "klasor": "Eminence",
-      "imza": "87a3dca03eb7",
+      "imza": "f5c4d49b2158",
       "ilk_yayin": "2026-10-08",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Venüs",
@@ -1121,7 +1159,7 @@
       "aliases": [],
       "ozellikler": {
         "sistem": "[[Sol]]",
-        "sira": 2,
+        "sira": "2",
         "renk": "#d4a420",
         "sinif": "kayalık",
         "halka": null
@@ -1131,9 +1169,9 @@
       ],
       "ozet": "",
       "klasor": "Sol",
-      "imza": "61e531602d6b",
+      "imza": "5606261b699c",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     },
     {
       "ad": "Vermis Geçitleri",
@@ -1167,12 +1205,8 @@
       "ilk_bolum": null,
       "aliases": [],
       "ozellikler": {
-        "baskent": [
-          [
-            "Gaida Şehri"
-          ]
-        ],
-        "kurulus": 2222,
+        "baskent": "[[Gaida Şehri]]",
+        "kurulus": "2222",
         "kurucu": null,
         "yonetim": "Oligarşi",
         "lider": "Sözcü Vera Dumas",
@@ -1180,13 +1214,13 @@
         "ekonomi": null
       },
       "baglantilar": [
-        "\"Gaida Şehri\""
+        "Gaida Şehri"
       ],
       "ozet": "",
       "klasor": "Yıldız Ateşeliği",
-      "imza": "7defb4a2cb36",
+      "imza": "6f8052109a3b",
       "ilk_yayin": "2026-10-09",
-      "son_degisim": "2026-12-16"
+      "son_degisim": "2026-12-20"
     }
   ],
   "yonetilen_dosyalar": [
@@ -1221,6 +1255,7 @@
     "wiki/Gok_Cisimleri/Gezegenler/Merkür.md",
     "wiki/Gok_Cisimleri/Gezegenler/Neptün.md",
     "wiki/Gok_Cisimleri/Gezegenler/Pardis.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Proxima_-_I.md",
     "wiki/Gok_Cisimleri/Gezegenler/Satürn.md",
     "wiki/Gok_Cisimleri/Gezegenler/Tau_Ceti_-_IV.md",
     "wiki/Gok_Cisimleri/Gezegenler/Titan.md",
