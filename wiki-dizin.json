@@ -862,7 +862,7 @@
       "ilk_bolum": null,
       "aliases": [],
       "ozellikler": {
-        "sistem": "[[Alfa Centauri]]",
+        "sistem": "[[Proxima Centauri]]",
         "sira": "1",
         "renk": "#b3a2a1",
         "sinif": "kayalık",
@@ -883,11 +883,11 @@
         "terraform": null
       },
       "baglantilar": [
-        "Alfa Centauri"
+        "Proxima Centauri"
       ],
       "ozet": "",
       "klasor": "Proxima Centauri",
-      "imza": "a0615a79ee2c",
+      "imza": "db7035740018",
       "ilk_yayin": "2026-12-20",
       "son_degisim": "2026-12-20"
     },
