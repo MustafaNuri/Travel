@@ -87,6 +87,20 @@
       "durum": "eklendi"
     },
     {
+      "baslik": "Proxima - II",
+      "url": "wiki.html?madde=Proxima_-_II",
+      "tur": "gezegen",
+      "tarih": "2026-12-20",
+      "durum": "eklendi"
+    },
+    {
+      "baslik": "Proxima - III",
+      "url": "wiki.html?madde=Proxima_-_III",
+      "tur": "gezegen",
+      "tarih": "2026-12-20",
+      "durum": "eklendi"
+    },
+    {
       "baslik": "Merkez Cumhuriyeti",
       "url": "wiki.html?madde=Merkez_Cumhuriyeti",
       "tur": "devlet",
@@ -131,20 +145,6 @@
     {
       "baslik": "Gaida",
       "url": "wiki.html?madde=Gaida",
-      "tur": "gezegen",
-      "tarih": "2026-12-20",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Venno",
-      "url": "wiki.html?madde=Venno",
-      "tur": "uydu",
-      "tarih": "2026-12-20",
-      "durum": "guncellendi"
-    },
-    {
-      "baslik": "Henya - II",
-      "url": "wiki.html?madde=Henya_-_II",
       "tur": "gezegen",
       "tarih": "2026-12-20",
       "durum": "guncellendi"
@@ -871,15 +871,15 @@
         "yorunge_uzakligi": "0.029",
         "yil_suresi": "5.12",
         "gun_suresi": "122",
-        "gelgit_kilidi": "evet",
+        "gelgit_kilidi": "Evet",
         "ortalama_sicaklik": "345",
         "sicaklik_araligi": "120 - 432",
         "isinim": "1.9",
-        "atmosfer": "yok",
+        "atmosfer": "Yok",
         "basinc": "0",
         "su": "buz",
         "yasanabilirlik": "Yaşanamaz",
-        "yerli_yasam": "yok",
+        "yerli_yasam": "Yok",
         "terraform": null
       },
       "baglantilar": [
@@ -887,7 +887,83 @@
       ],
       "ozet": "",
       "klasor": "Proxima Centauri",
-      "imza": "95b9c45b5d5f",
+      "imza": "3172ff0a16e6",
+      "ilk_yayin": "2026-12-20",
+      "son_degisim": "2026-12-20"
+    },
+    {
+      "ad": "Proxima - II",
+      "slug": "Proxima_-_II",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Proxima_-_II.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Proxima Centauri]]",
+        "sira": "2",
+        "renk": "#79b1bd",
+        "sinif": "kayalık",
+        "halka": null,
+        "yercekimi": "1.1",
+        "yorunge_uzakligi": "0.0485",
+        "yil_suresi": "11.2",
+        "gun_suresi": "260",
+        "gelgit_kilidi": "Evet",
+        "ortalama_sicaklik": "246",
+        "sicaklik_araligi": "201 - 322",
+        "isinim": "0.65",
+        "atmosfer": "ince",
+        "basinc": "0.1",
+        "su": "Sıvı",
+        "yasanabilirlik": "Destekli",
+        "yerli_yasam": "Küçük yerleşimler",
+        "terraform": null
+      },
+      "baglantilar": [
+        "Proxima Centauri"
+      ],
+      "ozet": "",
+      "klasor": "Proxima Centauri",
+      "imza": "ea88a9202a2f",
+      "ilk_yayin": "2026-12-20",
+      "son_degisim": "2026-12-20"
+    },
+    {
+      "ad": "Proxima - III",
+      "slug": "Proxima_-_III",
+      "kategori": "Gok_Cisimleri/Gezegenler",
+      "dosya": "wiki/Gok_Cisimleri/Gezegenler/Proxima_-_III.md",
+      "tur": "gezegen",
+      "ilk_bolum": null,
+      "aliases": [],
+      "ozellikler": {
+        "sistem": "[[Proxima Centauri]]",
+        "sira": "3",
+        "renk": "#754bd6",
+        "sinif": "buz devi",
+        "halka": "#754bd6",
+        "yercekimi": null,
+        "yorunge_uzakligi": "1.72",
+        "yil_suresi": "2320",
+        "gun_suresi": "20",
+        "gelgit_kilidi": "Hayır",
+        "ortalama_sicaklik": "35",
+        "sicaklik_araligi": null,
+        "isinim": null,
+        "atmosfer": null,
+        "basinc": null,
+        "su": null,
+        "yasanabilirlik": null,
+        "yerli_yasam": null,
+        "terraform": null
+      },
+      "baglantilar": [
+        "Proxima Centauri"
+      ],
+      "ozet": "",
+      "klasor": "Proxima Centauri",
+      "imza": "7b6b6118ccd3",
       "ilk_yayin": "2026-12-20",
       "son_degisim": "2026-12-20"
     },
@@ -1256,6 +1332,8 @@
     "wiki/Gok_Cisimleri/Gezegenler/Neptün.md",
     "wiki/Gok_Cisimleri/Gezegenler/Pardis.md",
     "wiki/Gok_Cisimleri/Gezegenler/Proxima_-_I.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Proxima_-_II.md",
+    "wiki/Gok_Cisimleri/Gezegenler/Proxima_-_III.md",
     "wiki/Gok_Cisimleri/Gezegenler/Satürn.md",
     "wiki/Gok_Cisimleri/Gezegenler/Tau_Ceti_-_IV.md",
     "wiki/Gok_Cisimleri/Gezegenler/Titan.md",
